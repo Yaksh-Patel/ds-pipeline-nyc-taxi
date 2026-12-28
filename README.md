@@ -39,3 +39,8 @@ documentation and are labelled in the posts.
 
 [NYC Taxi & Limousine Commission trip records](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page).
 The files are not stored in this repository; `taxi.download` fetches them from the TLC's public server.
+
+## Licence
+
+The code is under the [MIT licence](LICENSE): use it, change it, share it, and keep the copyright
+notice. The trip records belong to the NYC Taxi & Limousine Commission and aren't covered by it.
