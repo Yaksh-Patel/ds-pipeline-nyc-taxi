@@ -1,0 +1,105 @@
+{
+  "raw": {
+    "2024-01": {
+      "rows": 2964624,
+      "columns": 19,
+      "has_cbd_congestion_fee": false,
+      "passenger_count_missing": 0.04727817085741733,
+      "share_kept_by_cleaning": 0.9643563568263631
+    },
+    "2024-02": {
+      "rows": 3007526,
+      "columns": 19,
+      "has_cbd_congestion_fee": false,
+      "passenger_count_missing": 0.061715177192150625,
+      "share_kept_by_cleaning": 0.961298090191074
+    },
+    "2024-03": {
+      "rows": 3582628,
+      "columns": 19,
+      "has_cbd_congestion_fee": false,
+      "passenger_count_missing": 0.11896015997195356,
+      "share_kept_by_cleaning": 0.956698825554872
+    },
+    "2024-04": {
+      "rows": 3514289,
+      "columns": 19,
+      "has_cbd_congestion_fee": false,
+      "passenger_count_missing": 0.11626135471499356,
+      "share_kept_by_cleaning": 0.9680091762515832
+    },
+    "2024-05": {
+      "rows": 3723833,
+      "columns": 19,
+      "has_cbd_congestion_fee": false,
+      "passenger_count_missing": 0.10866921260969543,
+      "share_kept_by_cleaning": 0.9676481195585301
+    },
+    "2024-06": {
+      "rows": 3539193,
+      "columns": 19,
+      "has_cbd_congestion_fee": false,
+      "passenger_count_missing": 0.11606628968807296,
+      "share_kept_by_cleaning": 0.9650375099634295
+    },
+    "2025-01": {
+      "rows": 3475226,
+      "columns": 20,
+      "has_cbd_congestion_fee": true,
+      "passenger_count_missing": 0.1554284527107014,
+      "share_kept_by_cleaning": 0.9327919968370403
+    }
+  },
+  "example": {
+    "split": {
+      "train": [
+        "2024-01",
+        "2024-02",
+        "2024-03"
+      ],
+      "valid": [
+        "2024-04"
+      ],
+      "test": [
+        "2024-05"
+      ]
+    },
+    "rows": {
+      "train": 300000,
+      "valid": 100000,
+      "test": 100000
+    },
+    "train_duration_min": {
+      "median": 12.133333333333333,
+      "mean": 15.501708333333333,
+      "p10": 4.85,
+      "p90": 29.833333333333332
+    },
+    "pickup_zones_in_train": 236,
+    "zone_pairs_in_train": 11158,
+    "zone_pairs_with_5_plus_trips": 4181,
+    "share_pickups_manhattan_train": 0.9005866666666666,
+    "late_by_minutes": 10,
+    "late_rate": {
+      "train": 0.07431333333333333,
+      "valid": 0.10057,
+      "test": 0.12855
+    },
+    "median_duration_by_month": {
+      "2024-01": 11.733333333333333,
+      "2024-02": 12.133333333333333,
+      "2024-03": 12.55,
+      "2024-04": 12.95,
+      "2024-05": 13.45,
+      "2024-06": 13.083333333333334,
+      "2025-01": 11.7
+    }
+  },
+  "test_mae_from_part00": {
+    "mae_overall_median": 9.412193166666666,
+    "mae_route_median": 5.592800416666666,
+    "mae_lightgbm_default": 4.631403654416767,
+    "mae_final_params": 4.395326073526299,
+    "mae_final_refit_train_plus_valid": 4.303386132872647
+  }
+}

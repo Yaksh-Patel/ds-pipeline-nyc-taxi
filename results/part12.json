@@ -1,0 +1,287 @@
+{
+  "skew_mae_may": {
+    "none": 4.303386132872647,
+    "hour sent in UTC": 5.488515401032623,
+    "pickup and drop-off swapped": 4.812964577450178,
+    "weekday counted from Sunday = 0": 4.473218242578539,
+    "borough names in lower case": 6.476096052728858,
+    "passenger_count filled with 0": 4.328993331591169,
+    "route miles turned into km": 4.336833310426473
+  },
+  "behaviour_may": {
+    "mae": 4.303386132872647,
+    "mae_route_median": 5.499043,
+    "ratio": 0.7825700095221381,
+    "passenger_count_1_vs_4_median_abs_change": 0.5883620854062537,
+    "passenger_count_share_moved_over_2_min": 0.0292,
+    "rush_slower_than_4am_share": 1.0,
+    "rush_minus_4am_median": 5.494632353262119,
+    "prediction_range": [
+      1.1872706464600946,
+      91.72045777839712
+    ],
+    "by_borough": {
+      "Bronx": {
+        "n": 303,
+        "err": 12.723611807349469,
+        "base": 20.622222222222224
+      },
+      "Brooklyn": {
+        "n": 1492,
+        "err": 9.602866173980495,
+        "base": 14.100765192135835
+      },
+      "Manhattan": {
+        "n": 88963,
+        "err": 3.7259107312929878,
+        "base": 4.641189502002705
+      },
+      "N/A": {
+        "n": 17,
+        "err": 5.8917401978381365,
+        "base": 12.627450980392156
+      },
+      "Queens": {
+        "n": 8907,
+        "err": 8.709715604611374,
+        "base": 11.922185734066838
+      },
+      "Staten Island": {
+        "n": 3,
+        "err": 13.187355292700952,
+        "base": 11.116666666666665
+      },
+      "Unknown": {
+        "n": 315,
+        "err": 9.430246509606164,
+        "base": 10.42653439153439
+      }
+    }
+  },
+  "mutants_first_run": {
+    "refunds kept": {
+      "test_data.py": [
+        "test_cleaning_drops_bad_rows_and_keeps_good_ones[refund]"
+      ],
+      "test_features.py": [],
+      "test_model_quality.py": []
+    },
+    "stray dates kept": {
+      "test_data.py": [
+        "test_cleaning_drops_bad_rows_and_keeps_good_ones[stray date]"
+      ],
+      "test_features.py": [],
+      "test_model_quality.py": []
+    },
+    "weekday off by one": {
+      "test_data.py": [],
+      "test_features.py": [],
+      "test_model_quality.py": []
+    },
+    "mean instead of median": {
+      "test_data.py": [],
+      "test_features.py": [
+        "test_route_median_matches_hand_arithmetic"
+      ],
+      "test_model_quality.py": []
+    },
+    "distance leaked in": {
+      "test_data.py": [],
+      "test_features.py": [
+        "test_one_row_at_a_time_equals_the_whole_batch",
+        "test_prediction_ignores_everything_unknown_at_pickup",
+        "test_saved_pipeline_carries_its_features"
+      ],
+      "test_model_quality.py": []
+    },
+    "no fallback for new routes": {
+      "test_data.py": [],
+      "test_features.py": [
+        "test_route_median_matches_hand_arithmetic",
+        "test_unseen_zone_falls_back_instead_of_failing"
+      ],
+      "test_model_quality.py": [
+        "test_minimum_quality",
+        "test_no_slice_is_worse_than_the_lookup_table",
+        "test_predictions_are_possible_trips"
+      ]
+    },
+    "miles turned into km": {
+      "test_data.py": [],
+      "test_features.py": [
+        "test_route_median_matches_hand_arithmetic"
+      ],
+      "test_model_quality.py": []
+    },
+    "is_late uses >=": {
+      "test_data.py": [],
+      "test_features.py": [
+        "test_late_means_strictly_more_than_ten_minutes_over"
+      ],
+      "test_model_quality.py": []
+    }
+  },
+  "mutants": {
+    "refunds kept": {
+      "test_data.py": [
+        "test_cleaning_drops_bad_rows_and_keeps_good_ones[refund]"
+      ],
+      "test_features.py": [],
+      "test_model_quality.py": []
+    },
+    "stray dates kept": {
+      "test_data.py": [
+        "test_cleaning_drops_bad_rows_and_keeps_good_ones[stray date]"
+      ],
+      "test_features.py": [],
+      "test_model_quality.py": []
+    },
+    "weekday off by one": {
+      "test_data.py": [
+        "test_calendar_columns_mean_what_the_model_expects"
+      ],
+      "test_features.py": [],
+      "test_model_quality.py": []
+    },
+    "mean instead of median": {
+      "test_data.py": [],
+      "test_features.py": [
+        "test_route_median_matches_hand_arithmetic"
+      ],
+      "test_model_quality.py": []
+    },
+    "distance leaked in": {
+      "test_data.py": [],
+      "test_features.py": [
+        "test_one_row_at_a_time_equals_the_whole_batch",
+        "test_prediction_ignores_everything_unknown_at_pickup",
+        "test_saved_pipeline_carries_its_features"
+      ],
+      "test_model_quality.py": []
+    },
+    "no fallback for new routes": {
+      "test_data.py": [],
+      "test_features.py": [
+        "test_route_median_matches_hand_arithmetic",
+        "test_unseen_zone_falls_back_instead_of_failing"
+      ],
+      "test_model_quality.py": [
+        "test_minimum_quality",
+        "test_no_slice_is_worse_than_the_lookup_table",
+        "test_predictions_are_possible_trips"
+      ]
+    },
+    "miles turned into km": {
+      "test_data.py": [],
+      "test_features.py": [
+        "test_route_median_matches_hand_arithmetic"
+      ],
+      "test_model_quality.py": []
+    },
+    "is_late uses >=": {
+      "test_data.py": [],
+      "test_features.py": [
+        "test_late_means_strictly_more_than_ten_minutes_over"
+      ],
+      "test_model_quality.py": []
+    }
+  },
+  "gate": {
+    "april added": {
+      "mae_current": 4.395326073526299,
+      "mae_candidate": 4.303386132872647,
+      "diff": -0.091939940653652,
+      "ci_by_day": [
+        -0.10433078696070602,
+        -0.07969151464994184
+      ],
+      "ci_by_row": [
+        -0.09893725393097318,
+        -0.08441945974700754
+      ],
+      "worst_slice": "Manhattan",
+      "worst_slice_change": -0.01647354933497225,
+      "slice_change": {
+        "Brooklyn": -0.04150070640468584,
+        "Manhattan": -0.01647354933497225,
+        "Queens": -0.033945068944171375,
+        "airport trips": -0.03210318070266327,
+        "other trips": -0.018075765748602035,
+        "day": -0.021195892337945166,
+        "night": -0.018943862898774144
+      },
+      "checks": {
+        "beats the lookup table by 15%": true,
+        "not worse than now by 0.05 min": true,
+        "no slice more than 10% worse": true
+      },
+      "clearly_better": true,
+      "promote": true
+    },
+    "new seed only": {
+      "mae_current": 4.395326073526299,
+      "mae_candidate": 4.394477136015142,
+      "diff": -0.0008489375111573663,
+      "ci_by_day": [
+        -0.0058899279169152075,
+        0.004186844780082437
+      ],
+      "ci_by_row": [
+        -0.005664992540174173,
+        0.004180237414304219
+      ],
+      "worst_slice": "Manhattan",
+      "worst_slice_change": 0.00039845785311087845,
+      "slice_change": {
+        "Brooklyn": -0.009698633601729734,
+        "Manhattan": 0.00039845785311087845,
+        "Queens": -0.001283613443643361,
+        "airport trips": 0.00027837176543910047,
+        "other trips": -0.0003129434962653166,
+        "day": -0.00024049351318022882,
+        "night": 0.00014274540657432944
+      },
+      "checks": {
+        "beats the lookup table by 15%": true,
+        "not worse than now by 0.05 min": true,
+        "no slice more than 10% worse": true
+      },
+      "clearly_better": false,
+      "promote": true
+    },
+    "april added, Brooklyn lost": {
+      "mae_current": 4.395326073526299,
+      "mae_candidate": 4.4809485650879886,
+      "diff": 0.08562249156168954,
+      "ci_by_day": [
+        0.06345652488003303,
+        0.10845241737192661
+      ],
+      "ci_by_row": [
+        0.06884258051208977,
+        0.10146030372793888
+      ],
+      "worst_slice": "Brooklyn",
+      "worst_slice_change": 1.162329222279288,
+      "slice_change": {
+        "Brooklyn": 1.162329222279288,
+        "Manhattan": -0.017336873340856318,
+        "Queens": -0.03328455588330059,
+        "airport trips": -0.03179042152472944,
+        "other trips": 0.03250667046655531,
+        "day": 0.017646034458967508,
+        "night": 0.03249314990600771
+      },
+      "checks": {
+        "beats the lookup table by 15%": true,
+        "not worse than now by 0.05 min": false,
+        "no slice more than 10% worse": false
+      },
+      "clearly_better": false,
+      "promote": false
+    }
+  },
+  "rows_lost": 4066,
+  "share_lost": 0.010165,
+  "gate_rows": 100000
+}

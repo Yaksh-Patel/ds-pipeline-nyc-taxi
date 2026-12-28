@@ -1,0 +1,106 @@
+{
+  "release": {
+    "mae_current": 4.631403654416767,
+    "mae_candidate": 4.395326073526299,
+    "gain_min": 0.23607758089046788,
+    "sd_of_paired_difference": 1.8671147427191672,
+    "sd_of_error_current": 6.5357381981600575,
+    "trips_shadow": 491,
+    "trips_split_per_arm": 11098,
+    "trips_split_total_50_50": 22196,
+    "trips_canary_5pct_total": 107969
+  },
+  "model_version": "d6286400620d",
+  "backfill": {
+    "days": 31,
+    "rows": 100000,
+    "seconds": 3.0863215420004053,
+    "same_after_rerun": true,
+    "mae_test": 4.3033868900000005,
+    "mb_on_disk": 1.372924
+  },
+  "throughput_one_core": {
+    "1": {
+      "ms_per_call": 2.850395500445302,
+      "us_per_trip": 2850.395500445302,
+      "trips_per_s": 350.82850777857857
+    },
+    "10": {
+      "ms_per_call": 3.4152705002270523,
+      "us_per_trip": 341.5270500227052,
+      "trips_per_s": 2928.025759404763
+    },
+    "100": {
+      "ms_per_call": 6.035167000391084,
+      "us_per_trip": 60.35167000391084,
+      "trips_per_s": 16569.54977277678
+    },
+    "1000": {
+      "ms_per_call": 32.476916500399966,
+      "us_per_trip": 32.476916500399966,
+      "trips_per_s": 30791.100503266207
+    },
+    "10000": {
+      "ms_per_call": 295.8095420008249,
+      "us_per_trip": 29.580954200082488,
+      "trips_per_s": 33805.535590099775
+    },
+    "100000": {
+      "ms_per_call": 3165.584416999991,
+      "us_per_trip": 31.65584416999991,
+      "trips_per_s": 31589.743575617395
+    },
+    "one_trip_ms": {
+      "p50": 3.10041650027415,
+      "p95": 3.8537482503215856,
+      "p99": 5.2816975794939935
+    }
+  },
+  "demand": {
+    "raw_trips_may": 3723800,
+    "mean_per_s": 1.3903076463560335,
+    "peak_minute_per_s": 3.9166666666666665,
+    "quietest_minute_trips": 1,
+    "minutes_with_trips": 44610
+  },
+  "lookup": {
+    "routes": 2287,
+    "rows": 384216,
+    "seconds": 7.5881736669998645,
+    "file_mb": 2.141992,
+    "test_trips_covered": 0.88273,
+    "mae_table_on_covered": 3.961704448215861,
+    "mae_live_on_covered": 3.914688381949473,
+    "mae_live_on_uncovered": 7.229242410457817
+  },
+  "managed_routes": {
+    "ping": 200,
+    "predict": {
+      "duration_min": 9.6,
+      "route_seen": true,
+      "model_version": "1.0.0"
+    },
+    "invocations": {
+      "model_version": "1.0.0",
+      "predictions": [
+        {
+          "duration_min": 9.6,
+          "route_seen": true
+        }
+      ]
+    },
+    "instances": {
+      "predictions": [
+        {
+          "duration_min": 9.6,
+          "route_seen": true
+        }
+      ]
+    }
+  },
+  "one_trip_ms_busy_machine": {
+    "p50": 3.0074790001890506,
+    "p95": 20.476916350116788,
+    "p99": 36.585414999881316
+  }
+}

@@ -1,0 +1,7531 @@
+{
+  "zones": {
+    "table": {
+      "trips": 9147191,
+      "zones_seen": 259,
+      "zones_kept": 118,
+      "share_of_trips_kept": 0.9947838631553665,
+      "median_trips_all_zones": 789.0,
+      "max_trips": 441003
+    },
+    "choose_k": {
+      "1": {
+        "inertia": 8.834606239354123,
+        "gap": 0.8073279895178831,
+        "gap_se": 0.037524792644312945
+      },
+      "2": {
+        "inertia": 5.799695149447058,
+        "gap": 0.89110754997424,
+        "gap_se": 0.049037210329958406,
+        "k": 2,
+        "noise": 0,
+        "largest": 60,
+        "silhouette": 0.2989050275461983,
+        "davies_bouldin": 1.2560203587939214,
+        "calinski_harabasz": 60.70141229108978,
+        "stability_ari": 0.7145415429618697,
+        "jaccard": [
+          0.844,
+          0.857
+        ]
+      },
+      "3": {
+        "inertia": 4.087116662592242,
+        "gap": 0.9987761144249505,
+        "gap_se": 0.041066677075010015,
+        "k": 3,
+        "noise": 0,
+        "largest": 60,
+        "silhouette": 0.32936970694937223,
+        "davies_bouldin": 1.0179417814598077,
+        "calinski_harabasz": 66.79052084866862,
+        "stability_ari": 0.7226645350818914,
+        "jaccard": [
+          0.807,
+          0.835,
+          0.826
+        ]
+      },
+      "4": {
+        "inertia": 3.278859582707368,
+        "gap": 1.0518443447644568,
+        "gap_se": 0.035753717200237914,
+        "k": 4,
+        "noise": 0,
+        "largest": 50,
+        "silhouette": 0.30048172047272875,
+        "davies_bouldin": 1.114201795012069,
+        "calinski_harabasz": 64.38774446640237,
+        "stability_ari": 0.6532009675539837,
+        "jaccard": [
+          0.801,
+          0.742,
+          0.725,
+          0.82
+        ]
+      },
+      "5": {
+        "inertia": 2.6812308095904296,
+        "gap": 1.1505586879679224,
+        "gap_se": 0.033126416824365644,
+        "k": 5,
+        "noise": 0,
+        "largest": 33,
+        "silhouette": 0.2969722968393498,
+        "davies_bouldin": 1.0597434015651248,
+        "calinski_harabasz": 64.83323079424785,
+        "stability_ari": 0.7472681722975275,
+        "jaccard": [
+          0.858,
+          0.96,
+          0.717,
+          0.78,
+          0.829
+        ]
+      },
+      "6": {
+        "inertia": 2.438841011618597,
+        "gap": 1.1533896879967078,
+        "gap_se": 0.03823717387412738,
+        "k": 6,
+        "noise": 0,
+        "largest": 26,
+        "silhouette": 0.2628410799873971,
+        "davies_bouldin": 1.1725748421516253,
+        "calinski_harabasz": 58.74312446722157,
+        "stability_ari": 0.623104602261882,
+        "jaccard": [
+          0.699,
+          0.476,
+          0.516,
+          0.747,
+          0.844,
+          0.97
+        ]
+      },
+      "7": {
+        "inertia": 2.2428673386403712,
+        "gap": 1.165525286883666,
+        "gap_se": 0.03496655182380885,
+        "k": 7,
+        "noise": 0,
+        "largest": 27,
+        "silhouette": 0.2767433160239405,
+        "davies_bouldin": 1.0857860140533782,
+        "calinski_harabasz": 54.37110236628126,
+        "stability_ari": 0.6313671289025448,
+        "jaccard": [
+          0.321,
+          0.715,
+          0.943,
+          0.696,
+          0.584,
+          0.408,
+          0.775
+        ]
+      },
+      "8": {
+        "inertia": 2.10683116989596,
+        "gap": 1.1520235658836946,
+        "gap_se": 0.03282854151137426,
+        "k": 8,
+        "noise": 0,
+        "largest": 22,
+        "silhouette": 0.2550690611663477,
+        "davies_bouldin": 1.135372764117042,
+        "calinski_harabasz": 50.18066049788641,
+        "stability_ari": 0.5998658764513517,
+        "jaccard": [
+          0.374,
+          0.656,
+          0.628,
+          0.667,
+          0.758,
+          0.918,
+          0.431,
+          0.449
+        ]
+      },
+      "9": {
+        "inertia": 1.9431058255419433,
+        "gap": 1.1786505708471922,
+        "gap_se": 0.03650604709798187,
+        "k": 9,
+        "noise": 0,
+        "largest": 27,
+        "silhouette": 0.2553668350164741,
+        "davies_bouldin": 1.0225479611686912,
+        "calinski_harabasz": 48.322995023702646,
+        "stability_ari": 0.5536464596163999,
+        "jaccard": [
+          0.611,
+          0.445,
+          0.877,
+          0.505,
+          0.642,
+          0.712,
+          0.463,
+          0.392,
+          0.495
+        ]
+      },
+      "10": {
+        "inertia": 1.82472928565183,
+        "gap": 1.179572822340985,
+        "gap_se": 0.029487809739695683,
+        "k": 10,
+        "noise": 0,
+        "largest": 20,
+        "silhouette": 0.23775472185845878,
+        "davies_bouldin": 1.1048646454961835,
+        "calinski_harabasz": 46.09917981032386,
+        "stability_ari": 0.5594085432363349,
+        "jaccard": [
+          0.849,
+          0.522,
+          0.474,
+          0.615,
+          0.646,
+          0.666,
+          0.476,
+          0.761,
+          0.486,
+          0.436
+        ]
+      }
+    },
+    "gap_choice": 5,
+    "restarts": {
+      "random_within_1pct": 0.46,
+      "kpp_within_1pct": 0.585,
+      "random_worst_over_best": 1.2651268144568242,
+      "kpp_worst_over_best": 1.2448624075025527
+    },
+    "jaccard_by_name": {
+      "nightlife": 0.8578144078144077,
+      "morning commute": 0.9604320094780853,
+      "daytime city": 0.7174059678615069,
+      "evening city": 0.7799718160334369,
+      "mixed outer": 0.8288967109457155
+    },
+    "profiles": {
+      "nightlife": {
+        "zones": 12,
+        "trip_share": 0.09790001140724776,
+        "night_share": 0.4899482109747754,
+        "morning_share": 0.10587971084469704,
+        "weekend_share": 0.5211674413379574,
+        "median_min": 12.816666666666666,
+        "median_miles": 2.205,
+        "median_trips": 48606.0,
+        "peak_hour": 0,
+        "silhouette": 0.36435243682769164,
+        "negative_sil": 1,
+        "hours": [
+          0.0929,
+          0.0842,
+          0.0665,
+          0.0505,
+          0.0321,
+          0.0098,
+          0.0092,
+          0.0153,
+          0.0221,
+          0.0199,
+          0.0187,
+          0.0207,
+          0.0256,
+          0.0271,
+          0.0308,
+          0.0319,
+          0.0332,
+          0.0351,
+          0.0461,
+          0.0514,
+          0.0533,
+          0.0597,
+          0.075,
+          0.0887
+        ],
+        "boroughs": {
+          "Manhattan": 8,
+          "Brooklyn": 4
+        },
+        "busiest": [
+          "East Village",
+          "West Village",
+          "Greenwich Village South",
+          "Lower East Side",
+          "Little Italy/NoLiTa"
+        ],
+        "most_central": [
+          "Lower East Side",
+          "Williamsburg (South Side)",
+          "Williamsburg (North Side)",
+          "Greenpoint",
+          "Alphabet City"
+        ]
+      },
+      "evening city": {
+        "zones": 33,
+        "trip_share": 0.4753306728144186,
+        "night_share": 0.19601056639952302,
+        "morning_share": 0.18368150055584437,
+        "weekend_share": 0.2959056786257081,
+        "median_min": 13.35,
+        "median_miles": 1.8,
+        "median_trips": 102584.0,
+        "peak_hour": 18,
+        "silhouette": 0.29481214425923086,
+        "negative_sil": 1,
+        "hours": [
+          0.0346,
+          0.0199,
+          0.0122,
+          0.0088,
+          0.0074,
+          0.0068,
+          0.0121,
+          0.0212,
+          0.0317,
+          0.0363,
+          0.039,
+          0.0435,
+          0.0489,
+          0.0513,
+          0.0554,
+          0.0581,
+          0.0619,
+          0.0691,
+          0.0763,
+          0.0688,
+          0.0619,
+          0.0618,
+          0.0617,
+          0.0514
+        ],
+        "boroughs": {
+          "Manhattan": 23,
+          "Brooklyn": 6,
+          "Queens": 4
+        },
+        "busiest": [
+          "Midtown Center",
+          "JFK Airport",
+          "Times Sq/Theatre District",
+          "Lincoln Square East",
+          "LaGuardia Airport"
+        ],
+        "most_central": [
+          "Midtown South",
+          "Flatiron",
+          "Greenwich Village North",
+          "TriBeCa/Civic Center",
+          "Seaport"
+        ]
+      },
+      "daytime city": {
+        "zones": 27,
+        "trip_share": 0.41424420170036125,
+        "night_share": 0.08102154686746005,
+        "morning_share": 0.2942206239327388,
+        "weekend_share": 0.2567344694887301,
+        "median_min": 11.25,
+        "median_miles": 1.7,
+        "median_trips": 109464.0,
+        "peak_hour": 18,
+        "silhouette": 0.29892494227555866,
+        "negative_sil": 0,
+        "hours": [
+          0.0123,
+          0.0067,
+          0.0037,
+          0.0026,
+          0.0038,
+          0.0069,
+          0.0192,
+          0.046,
+          0.0618,
+          0.0552,
+          0.0542,
+          0.0578,
+          0.0633,
+          0.0643,
+          0.0662,
+          0.0687,
+          0.0654,
+          0.072,
+          0.0728,
+          0.0588,
+          0.0474,
+          0.0389,
+          0.0307,
+          0.0213
+        ],
+        "boroughs": {
+          "Manhattan": 25,
+          "Brooklyn": 2
+        },
+        "busiest": [
+          "Upper East Side South",
+          "Upper East Side North",
+          "Midtown East",
+          "Penn Station/Madison Sq West",
+          "Upper West Side South"
+        ],
+        "most_central": [
+          "Upper West Side North",
+          "Lincoln Square West",
+          "Manhattan Valley",
+          "Lenox Hill East",
+          "Upper East Side North"
+        ]
+      },
+      "mixed outer": {
+        "zones": 30,
+        "trip_share": 0.009432079510494998,
+        "night_share": 0.16948668282990614,
+        "morning_share": 0.34312325244971864,
+        "weekend_share": 0.30599339310995755,
+        "median_min": 19.083333333333336,
+        "median_miles": 4.875,
+        "median_trips": 1782.0,
+        "peak_hour": 7,
+        "silhouette": 0.1967226138806577,
+        "negative_sil": 1,
+        "hours": [
+          0.0255,
+          0.0164,
+          0.0125,
+          0.0171,
+          0.0286,
+          0.0301,
+          0.053,
+          0.0689,
+          0.0677,
+          0.055,
+          0.0487,
+          0.0498,
+          0.0504,
+          0.05,
+          0.0477,
+          0.0478,
+          0.0561,
+          0.045,
+          0.0444,
+          0.043,
+          0.0376,
+          0.0352,
+          0.0333,
+          0.0362
+        ],
+        "boroughs": {
+          "Queens": 19,
+          "Brooklyn": 5,
+          "Manhattan": 4,
+          "Bronx": 2
+        },
+        "busiest": [
+          "Stuy Town/Peter Cooper Village",
+          "Central Harlem North",
+          "Hamilton Heights",
+          "Sunnyside",
+          "Astoria"
+        ],
+        "most_central": [
+          "Woodside",
+          "Sunnyside",
+          "Mott Haven/Port Morris",
+          "Jackson Heights",
+          "Briarwood/Jamaica Hills"
+        ]
+      },
+      "morning commute": {
+        "zones": 16,
+        "trip_share": 0.0030930345674773873,
+        "night_share": 0.06679245775395293,
+        "morning_share": 0.5382138290492293,
+        "weekend_share": 0.199099043505091,
+        "median_min": 32.979166666666664,
+        "median_miles": 4.75,
+        "median_trips": 1515.5,
+        "peak_hour": 7,
+        "silhouette": 0.4355655729185337,
+        "negative_sil": 0,
+        "hours": [
+          0.0069,
+          0.0037,
+          0.0027,
+          0.0048,
+          0.0258,
+          0.0527,
+          0.0893,
+          0.1068,
+          0.1054,
+          0.0958,
+          0.0778,
+          0.063,
+          0.0654,
+          0.0544,
+          0.044,
+          0.0377,
+          0.0303,
+          0.0308,
+          0.0282,
+          0.0233,
+          0.0164,
+          0.0118,
+          0.0104,
+          0.0124
+        ],
+        "boroughs": {
+          "Brooklyn": 13,
+          "Bronx": 2,
+          "Queens": 1
+        },
+        "busiest": [
+          "Crown Heights North",
+          "East New York",
+          "Prospect-Lefferts Gardens",
+          "Canarsie",
+          "Flatbush/Ditmas Park"
+        ],
+        "most_central": [
+          "East Flatbush/Remsen Village",
+          "Ocean Hill",
+          "Brownsville",
+          "Canarsie",
+          "East Flatbush/Farragut"
+        ]
+      }
+    },
+    "held_out_descriptors": {
+      "weekend_share": 0.4910406351340185,
+      "median_min": 0.5376971659705971,
+      "median_miles": 0.453402089862478,
+      "trips": 0.5906147142350039
+    },
+    "borders": [
+      {
+        "name": "Washington Heights North",
+        "cluster": 3,
+        "sil": -0.06792228309806456
+      },
+      {
+        "name": "Two Bridges/Seward Park",
+        "cluster": 0,
+        "sil": -0.03692447965277487
+      },
+      {
+        "name": "Downtown Brooklyn/MetroTech",
+        "cluster": 1,
+        "sil": -0.030850772230216577
+      },
+      {
+        "name": "Clinton West",
+        "cluster": 1,
+        "sil": 0.00026211009119945605
+      },
+      {
+        "name": "Queensbridge/Ravenswood",
+        "cluster": 3,
+        "sil": 0.025097887835169468
+      },
+      {
+        "name": "Stuy Town/Peter Cooper Village",
+        "cluster": 3,
+        "sil": 0.03888680719877616
+      }
+    ],
+    "vs_borough": {
+      "ari": 0.23094540268430783,
+      "nmi": 0.3226431473087747,
+      "homogeneity": 0.3817989061815548,
+      "completeness": 0.27935933213062947,
+      "v_measure": 0.32264314730877464,
+      "purity": 0.7457627118644068,
+      "purity_if_one_cluster": 0.5084745762711864,
+      "ari_random_labels": -0.00019765557110293326
+    },
+    "preparation": {
+      "raw shares": {
+        "ari_vs_chosen": 0.8020223596689512,
+        "sizes": [
+          33,
+          29,
+          28,
+          19,
+          9
+        ]
+      },
+      "standardised shares": {
+        "ari_vs_chosen": 0.7134742750315727,
+        "sizes": [
+          35,
+          29,
+          29,
+          16,
+          9
+        ]
+      },
+      "sqrt shares, PCA to 3": {
+        "ari_vs_chosen": 0.9018598106439353,
+        "sizes": [
+          31,
+          30,
+          29,
+          16,
+          12
+        ]
+      },
+      "raw counts": {
+        "ari_vs_chosen": 0.05784541883228979,
+        "sizes": [
+          82,
+          17,
+          11,
+          5,
+          3
+        ]
+      },
+      "descriptors, unscaled": {
+        "ari_vs_chosen": 0.06161775330073606,
+        "sizes": [
+          78,
+          16,
+          11,
+          9,
+          4
+        ],
+        "ari_vs_trips_only": 1.0
+      },
+      "descriptors, scaled, log trips": {
+        "ari_vs_chosen": 0.29504805361521735,
+        "sizes": [
+          38,
+          34,
+          28,
+          10,
+          8
+        ]
+      }
+    },
+    "gower": {
+      "ari_vs_chosen": 0.2140095546699836,
+      "ari_vs_borough": 0.9698931623549044,
+      "sizes": [
+        60,
+        30,
+        19,
+        5,
+        4
+      ]
+    },
+    "pca": {
+      "explained": [
+        0.5283461011379792,
+        0.2924640568482839,
+        0.05468822152026055,
+        0.03244314836057966,
+        0.019181982181058092,
+        0.016344354177065576
+      ],
+      "pc1_loadings": [
+        0.276,
+        0.266,
+        0.225,
+        0.14,
+        -0.053,
+        -0.232,
+        -0.341,
+        -0.353,
+        -0.291,
+        -0.24,
+        -0.186,
+        -0.135,
+        -0.112,
+        -0.07,
+        -0.015,
+        0.012,
+        0.045,
+        0.072,
+        0.119,
+        0.146,
+        0.183,
+        0.232,
+        0.274,
+        0.26
+      ],
+      "pc2_loadings": [
+        0.234,
+        0.266,
+        0.287,
+        0.326,
+        0.364,
+        0.278,
+        0.243,
+        0.147,
+        0.056,
+        -0.01,
+        -0.078,
+        -0.116,
+        -0.142,
+        -0.165,
+        -0.205,
+        -0.22,
+        -0.209,
+        -0.268,
+        -0.235,
+        -0.153,
+        -0.109,
+        -0.073,
+        0.021,
+        0.153
+      ],
+      "recon_mse": {
+        "1": 0.0014713546884541347,
+        "2": 0.0005589942430379376,
+        "3": 0.0003883908168154537,
+        "5": 0.00022734290001085488
+      }
+    },
+    "map": [
+      [
+        0.2965,
+        0.3543,
+        0,
+        "Alphabet City"
+      ],
+      [
+        -0.0534,
+        0.0708,
+        3,
+        "Astoria"
+      ],
+      [
+        -0.0528,
+        -0.0104,
+        3,
+        "Baisley Park"
+      ],
+      [
+        0.0004,
+        -0.3541,
+        2,
+        "Battery Park"
+      ],
+      [
+        0.0081,
+        -0.2576,
+        2,
+        "Battery Park City"
+      ],
+      [
+        -0.1734,
+        0.0855,
+        3,
+        "Bay Ridge"
+      ],
+      [
+        -0.1619,
+        0.1158,
+        3,
+        "Bedford"
+      ],
+      [
+        -0.0971,
+        -0.123,
+        2,
+        "Bloomingdale"
+      ],
+      [
+        0.1075,
+        -0.0068,
+        1,
+        "Boerum Hill"
+      ],
+      [
+        -0.1116,
+        0.1332,
+        3,
+        "Briarwood/Jamaica Hills"
+      ],
+      [
+        -0.0112,
+        -0.0743,
+        2,
+        "Brooklyn Heights"
+      ],
+      [
+        -0.4127,
+        0.0446,
+        4,
+        "Brownsville"
+      ],
+      [
+        -0.0641,
+        0.2661,
+        3,
+        "Bushwick South"
+      ],
+      [
+        -0.4088,
+        0.1509,
+        4,
+        "Canarsie"
+      ],
+      [
+        -0.1163,
+        0.087,
+        3,
+        "Carroll Gardens"
+      ],
+      [
+        -0.0693,
+        -0.0676,
+        2,
+        "Central Harlem"
+      ],
+      [
+        -0.1359,
+        0.0039,
+        3,
+        "Central Harlem North"
+      ],
+      [
+        -0.0118,
+        -0.2842,
+        2,
+        "Central Park"
+      ],
+      [
+        0.2621,
+        -0.0575,
+        1,
+        "Chinatown"
+      ],
+      [
+        0.1533,
+        0.0668,
+        1,
+        "Clinton East"
+      ],
+      [
+        -0.0586,
+        0.0001,
+        3,
+        "Clinton Hill"
+      ],
+      [
+        0.0406,
+        -0.0433,
+        1,
+        "Clinton West"
+      ],
+      [
+        -0.3682,
+        0.178,
+        4,
+        "Co-Op City"
+      ],
+      [
+        -0.1503,
+        -0.0536,
+        2,
+        "Cobble Hill"
+      ],
+      [
+        -0.2555,
+        0.0566,
+        4,
+        "Crown Heights North"
+      ],
+      [
+        -0.3342,
+        0.0942,
+        4,
+        "Crown Heights South"
+      ],
+      [
+        0.0495,
+        -0.0937,
+        1,
+        "Downtown Brooklyn/MetroTech"
+      ],
+      [
+        0.157,
+        -0.1068,
+        1,
+        "DUMBO/Vinegar Hill"
+      ],
+      [
+        0.1574,
+        -0.0919,
+        1,
+        "East Chelsea"
+      ],
+      [
+        -0.2819,
+        0.0179,
+        4,
+        "East Concourse/Concourse Village"
+      ],
+      [
+        0.149,
+        -0.1903,
+        1,
+        "East Elmhurst"
+      ],
+      [
+        -0.3915,
+        0.0881,
+        4,
+        "East Flatbush/Farragut"
+      ],
+      [
+        -0.4129,
+        0.1081,
+        4,
+        "East Flatbush/Remsen Village"
+      ],
+      [
+        -0.0917,
+        -0.0577,
+        2,
+        "East Harlem North"
+      ],
+      [
+        -0.0996,
+        -0.1475,
+        2,
+        "East Harlem South"
+      ],
+      [
+        -0.3274,
+        0.0908,
+        4,
+        "East New York"
+      ],
+      [
+        0.329,
+        0.1936,
+        0,
+        "East Village"
+      ],
+      [
+        0.1881,
+        0.4472,
+        0,
+        "East Williamsburg"
+      ],
+      [
+        0.0023,
+        0.1315,
+        3,
+        "Elmhurst"
+      ],
+      [
+        0.1688,
+        -0.1202,
+        1,
+        "Financial District North"
+      ],
+      [
+        0.2284,
+        -0.1618,
+        1,
+        "Financial District South"
+      ],
+      [
+        -0.2642,
+        0.0438,
+        4,
+        "Flatbush/Ditmas Park"
+      ],
+      [
+        0.1687,
+        -0.0499,
+        1,
+        "Flatiron"
+      ],
+      [
+        -0.4355,
+        0.1577,
+        4,
+        "Flatlands"
+      ],
+      [
+        0.0455,
+        0.0722,
+        3,
+        "Flushing Meadows-Corona Park"
+      ],
+      [
+        -0.0851,
+        0.0026,
+        3,
+        "Forest Hills"
+      ],
+      [
+        0.1298,
+        0.006,
+        1,
+        "Fort Greene"
+      ],
+      [
+        0.0324,
+        -0.0336,
+        1,
+        "Garment District"
+      ],
+      [
+        0.1157,
+        -0.0287,
+        1,
+        "Gramercy"
+      ],
+      [
+        0.3293,
+        0.2861,
+        0,
+        "Greenpoint"
+      ],
+      [
+        0.1954,
+        -0.0686,
+        1,
+        "Greenwich Village North"
+      ],
+      [
+        0.4265,
+        0.1566,
+        0,
+        "Greenwich Village South"
+      ],
+      [
+        -0.1425,
+        0.0645,
+        3,
+        "Hamilton Heights"
+      ],
+      [
+        0.1897,
+        0.0062,
+        1,
+        "Hudson Sq"
+      ],
+      [
+        -0.0164,
+        0.1403,
+        3,
+        "Jackson Heights"
+      ],
+      [
+        0.0114,
+        0.1339,
+        3,
+        "Jamaica"
+      ],
+      [
+        0.1358,
+        -0.0487,
+        1,
+        "JFK Airport"
+      ],
+      [
+        0.0894,
+        -0.0808,
+        1,
+        "Kips Bay"
+      ],
+      [
+        0.1445,
+        -0.2198,
+        1,
+        "LaGuardia Airport"
+      ],
+      [
+        -0.0744,
+        -0.1964,
+        2,
+        "Lenox Hill East"
+      ],
+      [
+        0.0094,
+        -0.1318,
+        2,
+        "Lenox Hill West"
+      ],
+      [
+        0.1105,
+        -0.1702,
+        1,
+        "Lincoln Square East"
+      ],
+      [
+        -0.078,
+        -0.1733,
+        2,
+        "Lincoln Square West"
+      ],
+      [
+        0.368,
+        0.0644,
+        0,
+        "Little Italy/NoLiTa"
+      ],
+      [
+        0.098,
+        0.0488,
+        1,
+        "Long Island City/Hunters Point"
+      ],
+      [
+        -0.0585,
+        0.0312,
+        3,
+        "Long Island City/Queens Plaza"
+      ],
+      [
+        0.4126,
+        0.3034,
+        0,
+        "Lower East Side"
+      ],
+      [
+        -0.114,
+        -0.1598,
+        2,
+        "Manhattan Valley"
+      ],
+      [
+        -0.0648,
+        -0.0656,
+        2,
+        "Manhattanville"
+      ],
+      [
+        -0.0584,
+        0.3899,
+        3,
+        "Maspeth"
+      ],
+      [
+        0.318,
+        0.0555,
+        0,
+        "Meatpacking/West Village West"
+      ],
+      [
+        0.1219,
+        -0.2307,
+        1,
+        "Midtown Center"
+      ],
+      [
+        0.0386,
+        -0.1817,
+        2,
+        "Midtown East"
+      ],
+      [
+        0.1326,
+        -0.1834,
+        1,
+        "Midtown North"
+      ],
+      [
+        0.1743,
+        -0.083,
+        1,
+        "Midtown South"
+      ],
+      [
+        -0.004,
+        -0.1715,
+        2,
+        "Morningside Heights"
+      ],
+      [
+        -0.0807,
+        0.0675,
+        3,
+        "Mott Haven/Port Morris"
+      ],
+      [
+        0.057,
+        -0.1531,
+        2,
+        "Murray Hill"
+      ],
+      [
+        -0.3573,
+        0.0794,
+        4,
+        "Ocean Hill"
+      ],
+      [
+        -0.1363,
+        0.0548,
+        3,
+        "Old Astoria"
+      ],
+      [
+        0.2046,
+        0.0458,
+        1,
+        "Park Slope"
+      ],
+      [
+        0.0142,
+        -0.0664,
+        2,
+        "Penn Station/Madison Sq West"
+      ],
+      [
+        -0.3244,
+        0.0336,
+        4,
+        "Prospect-Lefferts Gardens"
+      ],
+      [
+        0.0801,
+        0.08,
+        1,
+        "Prospect Heights"
+      ],
+      [
+        -0.1931,
+        0.0114,
+        3,
+        "Queensbridge/Ravenswood"
+      ],
+      [
+        -0.29,
+        0.0401,
+        4,
+        "Red Hook"
+      ],
+      [
+        -0.1086,
+        0.1049,
+        3,
+        "Richmond Hill"
+      ],
+      [
+        -0.3586,
+        0.0866,
+        4,
+        "Saint Albans"
+      ],
+      [
+        0.2631,
+        -0.0511,
+        1,
+        "Seaport"
+      ],
+      [
+        0.2965,
+        -0.0324,
+        1,
+        "SoHo"
+      ],
+      [
+        -0.1157,
+        0.0966,
+        3,
+        "South Jamaica"
+      ],
+      [
+        -0.0723,
+        0.0499,
+        3,
+        "South Ozone Park"
+      ],
+      [
+        -0.0142,
+        0.0906,
+        3,
+        "Springfield Gardens South"
+      ],
+      [
+        -0.0058,
+        0.0239,
+        3,
+        "Steinway"
+      ],
+      [
+        -0.0226,
+        0.0166,
+        3,
+        "Stuy Town/Peter Cooper Village"
+      ],
+      [
+        -0.2755,
+        0.1238,
+        4,
+        "Stuyvesant Heights"
+      ],
+      [
+        -0.0552,
+        0.0854,
+        3,
+        "Sunnyside"
+      ],
+      [
+        0.0222,
+        -0.117,
+        2,
+        "Sutton Place/Turtle Bay North"
+      ],
+      [
+        0.1729,
+        -0.0899,
+        1,
+        "Times Sq/Theatre District"
+      ],
+      [
+        0.1873,
+        -0.064,
+        1,
+        "TriBeCa/Civic Center"
+      ],
+      [
+        0.2192,
+        0.1075,
+        0,
+        "Two Bridges/Seward Park"
+      ],
+      [
+        0.0032,
+        -0.1595,
+        2,
+        "UN/Turtle Bay South"
+      ],
+      [
+        0.1927,
+        -0.14,
+        1,
+        "Union Sq"
+      ],
+      [
+        -0.0942,
+        -0.2388,
+        2,
+        "Upper East Side North"
+      ],
+      [
+        0.0178,
+        -0.236,
+        2,
+        "Upper East Side South"
+      ],
+      [
+        -0.0994,
+        -0.174,
+        2,
+        "Upper West Side North"
+      ],
+      [
+        -0.0065,
+        -0.1738,
+        2,
+        "Upper West Side South"
+      ],
+      [
+        -0.0487,
+        -0.0196,
+        3,
+        "Washington Heights North"
+      ],
+      [
+        -0.084,
+        -0.0505,
+        2,
+        "Washington Heights South"
+      ],
+      [
+        0.2087,
+        -0.1217,
+        1,
+        "West Chelsea/Hudson Yards"
+      ],
+      [
+        -0.189,
+        0.0055,
+        3,
+        "West Concourse"
+      ],
+      [
+        0.3346,
+        0.1221,
+        0,
+        "West Village"
+      ],
+      [
+        0.4426,
+        0.3715,
+        0,
+        "Williamsburg (North Side)"
+      ],
+      [
+        0.3213,
+        0.3261,
+        0,
+        "Williamsburg (South Side)"
+      ],
+      [
+        -0.0581,
+        0.1312,
+        3,
+        "Woodside"
+      ],
+      [
+        0.1102,
+        -0.2222,
+        1,
+        "World Trade Center"
+      ],
+      [
+        -0.211,
+        -0.1317,
+        2,
+        "Yorkville East"
+      ],
+      [
+        0.0056,
+        -0.0813,
+        2,
+        "Yorkville West"
+      ]
+    ],
+    "gmm_bic": {
+      "full-1": -784.9714805033906,
+      "full-2": -819.1988856232567,
+      "full-3": -832.4645340720366,
+      "full-4": -828.20271124122,
+      "full-5": -823.1991322907197,
+      "full-6": -789.4310080649533,
+      "full-7": -785.0938780627141,
+      "full-8": -737.685249634736,
+      "diag-1": -813.5955882501847,
+      "diag-2": -844.6204487234386,
+      "diag-3": -854.0051048550307,
+      "diag-4": -847.8001404642775,
+      "diag-5": -828.1582359211815,
+      "diag-6": -813.1883163622913,
+      "diag-7": -806.7430575904882,
+      "diag-8": -777.9904311751,
+      "tied-1": -784.9714805033906,
+      "tied-2": -794.5475605799272,
+      "tied-3": -829.059616018768,
+      "tied-4": -835.3151592642421,
+      "tied-5": -812.8657438851237,
+      "tied-6": -825.335126219541,
+      "tied-7": -844.9050718470027,
+      "tied-8": -846.1346043509657,
+      "spherical-1": -560.0108978428292,
+      "spherical-2": -658.6447782226196,
+      "spherical-3": -722.6361410217472,
+      "spherical-4": -765.7815025896174,
+      "spherical-5": -794.7830327790816,
+      "spherical-6": -803.411096424343,
+      "spherical-7": -790.9687874143765,
+      "spherical-8": -796.697797780126
+    },
+    "gmm_best": "diag-3",
+    "gmm_unsure": 28,
+    "gmm_parameters_24d_full_5": 1624,
+    "dbscan_eps": 0.14024315625024747,
+    "algorithms": {
+      "k-means, 5": {
+        "k": 5,
+        "noise": 0,
+        "largest": 33,
+        "silhouette": 0.2969722968393498,
+        "davies_bouldin": 1.0597434015651248,
+        "calinski_harabasz": 64.83323079424785,
+        "ari_vs_kmeans": 1.0,
+        "nightlife_jaccard": 1.0
+      },
+      "GMM, 3 (diag), chosen by BIC": {
+        "k": 3,
+        "noise": 0,
+        "largest": 51,
+        "silhouette": 0.23038147792148875,
+        "davies_bouldin": 1.370866060954729,
+        "calinski_harabasz": 35.17567611375392,
+        "ari_vs_kmeans": 0.3257787634531233,
+        "nightlife_jaccard": 0.5789473684210527
+      },
+      "GMM, 5 (diag)": {
+        "k": 5,
+        "noise": 0,
+        "largest": 74,
+        "silhouette": 0.2758751479548871,
+        "davies_bouldin": 1.391135872895666,
+        "calinski_harabasz": 35.63265800212169,
+        "ari_vs_kmeans": 0.3258232069835958,
+        "nightlife_jaccard": 0.9166666666666666
+      },
+      "Ward, 5": {
+        "k": 5,
+        "noise": 0,
+        "largest": 39,
+        "silhouette": 0.2640886696943901,
+        "davies_bouldin": 1.1565261875473678,
+        "calinski_harabasz": 58.95858610944104,
+        "ari_vs_kmeans": 0.6065891487119601,
+        "nightlife_jaccard": 1.0
+      },
+      "average linkage, 5": {
+        "k": 5,
+        "noise": 0,
+        "largest": 85,
+        "silhouette": 0.3164191287192129,
+        "davies_bouldin": 0.751679616407045,
+        "calinski_harabasz": 34.783182831497676,
+        "ari_vs_kmeans": 0.29325443478774055,
+        "nightlife_jaccard": 0.9166666666666666
+      },
+      "single linkage, 5": {
+        "k": 5,
+        "noise": 0,
+        "largest": 114,
+        "silhouette": 0.02500360448826518,
+        "davies_bouldin": 0.6272789142130558,
+        "calinski_harabasz": 2.7627839413143422,
+        "ari_vs_kmeans": 0.007542573091022319,
+        "nightlife_jaccard": 0.09565217391304348
+      },
+      "spectral, 5": {
+        "k": 5,
+        "noise": 0,
+        "largest": 36,
+        "silhouette": 0.2850989305398854,
+        "davies_bouldin": 1.0555351314848838,
+        "calinski_harabasz": 63.84504146853831,
+        "ari_vs_kmeans": 0.7856430362790341,
+        "nightlife_jaccard": 1.0
+      },
+      "DBSCAN": {
+        "k": 2,
+        "noise": 27,
+        "largest": 79,
+        "silhouette": 0.4436302866795564,
+        "davies_bouldin": 0.6763414817419965,
+        "calinski_harabasz": 55.41459488646616,
+        "ari_vs_kmeans": 0.2081181165945508,
+        "nightlife_jaccard": 0.04597701149425287
+      },
+      "HDBSCAN, min size 5": {
+        "k": 2,
+        "noise": 29,
+        "largest": 77,
+        "silhouette": 0.44517262700603855,
+        "davies_bouldin": 0.6776057735636228,
+        "calinski_harabasz": 54.91336179174384,
+        "ari_vs_kmeans": 0.1903545826136155,
+        "nightlife_jaccard": 0.047058823529411764
+      },
+      "HDBSCAN, min size 10": {
+        "k": 0,
+        "noise": 118,
+        "largest": 0,
+        "silhouette": null,
+        "davies_bouldin": null,
+        "calinski_harabasz": null,
+        "ari_vs_kmeans": 0.0,
+        "nightlife_jaccard": 0
+      }
+    },
+    "dbscan_sweep": {
+      "0.3": {
+        "k": 2,
+        "noise": 58,
+        "largest": 55,
+        "silhouette": 0.2332670489950471,
+        "davies_bouldin": 1.0034746030343826,
+        "calinski_harabasz": 9.415599939746173
+      },
+      "0.5": {
+        "k": 2,
+        "noise": 27,
+        "largest": 79,
+        "silhouette": 0.4436302866795564,
+        "davies_bouldin": 0.6763414817419965,
+        "calinski_harabasz": 55.41459488646616
+      },
+      "0.7": {
+        "k": 2,
+        "noise": 15,
+        "largest": 89,
+        "silhouette": 0.40887588774350886,
+        "davies_bouldin": 0.7263796631878929,
+        "calinski_harabasz": 54.76911309748082
+      },
+      "0.8": {
+        "k": 1,
+        "noise": 10,
+        "largest": 108,
+        "silhouette": null,
+        "davies_bouldin": null,
+        "calinski_harabasz": null
+      },
+      "0.9": {
+        "k": 1,
+        "noise": 7,
+        "largest": 111,
+        "silhouette": null,
+        "davies_bouldin": null,
+        "calinski_harabasz": null
+      }
+    },
+    "density_vs_kmeans": {
+      "DBSCAN": {
+        "nightlife": {
+          "-1": 8,
+          "0": 4
+        },
+        "evening city": {
+          "0": 32,
+          "-1": 1
+        },
+        "daytime city": {
+          "0": 25,
+          "-1": 2
+        },
+        "mixed outer": {
+          "0": 18,
+          "-1": 12
+        },
+        "morning commute": {
+          "1": 12,
+          "-1": 4
+        }
+      },
+      "HDBSCAN, min size 5": {
+        "nightlife": {
+          "-1": 8,
+          "0": 4
+        },
+        "evening city": {
+          "0": 30,
+          "-1": 3
+        },
+        "daytime city": {
+          "0": 25,
+          "-1": 2
+        },
+        "mixed outer": {
+          "0": 18,
+          "-1": 12
+        },
+        "morning commute": {
+          "1": 12,
+          "-1": 4
+        }
+      }
+    },
+    "cophenetic_ward": 0.5958266305030904,
+    "cophenetic_average": 0.7650444025766256,
+    "cophenetic_single": 0.552503680084229,
+    "nmf": {
+      "components": [
+        [
+          0.04,
+          0.013,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.026,
+          0.068,
+          0.059,
+          0.032,
+          0.02,
+          0.008,
+          0.004,
+          0.001,
+          0.0,
+          0.012,
+          0.07,
+          0.12,
+          0.112,
+          0.106,
+          0.114,
+          0.114,
+          0.082
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.007,
+          0.036,
+          0.066,
+          0.121,
+          0.153,
+          0.148,
+          0.12,
+          0.086,
+          0.066,
+          0.059,
+          0.043,
+          0.025,
+          0.016,
+          0.013,
+          0.01,
+          0.012,
+          0.011,
+          0.004,
+          0.0,
+          0.0,
+          0.004
+        ],
+        [
+          0.133,
+          0.122,
+          0.102,
+          0.084,
+          0.061,
+          0.02,
+          0.013,
+          0.003,
+          0.0,
+          0.0,
+          0.0,
+          0.006,
+          0.012,
+          0.017,
+          0.02,
+          0.024,
+          0.03,
+          0.009,
+          0.013,
+          0.032,
+          0.043,
+          0.055,
+          0.084,
+          0.117
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.005,
+          0.0,
+          0.013,
+          0.05,
+          0.075,
+          0.099,
+          0.111,
+          0.127,
+          0.135,
+          0.131,
+          0.098,
+          0.064,
+          0.045,
+          0.031,
+          0.015,
+          0.0,
+          0.0
+        ]
+      ],
+      "peak_hours": [
+        18,
+        7,
+        0,
+        15
+      ],
+      "rel_error": 0.18396271937232903
+    },
+    "maps": {
+      "pca": {
+        "trust": 0.9653079785035138,
+        "dist_rank_corr": 0.9611267035776383,
+        "silhouette": 0.43276505999667747
+      },
+      "tsne perplexity 5": {
+        "trust": 0.9571145101281522,
+        "dist_rank_corr": 0.8035158319411246,
+        "silhouette": 0.4363906979560852
+      },
+      "tsne perplexity 30": {
+        "trust": 0.9806945018602728,
+        "dist_rank_corr": 0.8306137961347921,
+        "silhouette": 0.43963131308555603
+      },
+      "umap neighbours 5": {
+        "trust": 0.9551880942538239,
+        "dist_rank_corr": 0.7431804478826398,
+        "silhouette": 0.43732969695026774
+      },
+      "umap neighbours 30": {
+        "trust": 0.960661430343117,
+        "dist_rank_corr": 0.8456693136639094,
+        "silhouette": 0.4797097281514087
+      },
+      "original": {
+        "silhouette": 0.2969722968393498
+      }
+    },
+    "blob": {
+      "original": 0.04942168943759171,
+      "tsne perplexity 5": 0.3905577063560486,
+      "umap neighbours 5": 0.4457755122889302
+    },
+    "april": {
+      "zones": 118,
+      "same_group": 0.9491525423728814,
+      "same_group_by_name": {
+        "nightlife": 1.0,
+        "evening city": 1.0,
+        "daytime city": 0.8148148148148148,
+        "mixed outer": 1.0,
+        "morning commute": 0.9375
+      },
+      "refit_ari": 0.7343021171683244,
+      "mean_distance_q1": 0.13791395472727505,
+      "mean_distance_april": 0.15375689534474668,
+      "over_q1_p95": 0.06779661016949153,
+      "moved": [
+        "Brooklyn Heights",
+        "Cobble Hill",
+        "East Harlem North",
+        "Murray Hill",
+        "Red Hook",
+        "Washington Heights South"
+      ],
+      "moved_sil": 0.15756398288672166,
+      "stayed_sil": 0.3044405993725263
+    },
+    "as_features": {
+      "ridge without": 4.8843344516049285,
+      "ridge with": 4.865009198581236,
+      "lightgbm without": 4.1424747317670265,
+      "lightgbm with": 4.116336108148729,
+      "shared pipeline without": 4.098292977764952,
+      "shared pipeline with": 4.082094471558526
+    },
+    "payment_type_0_share": {
+      "nightlife": 0.14257790953850305,
+      "evening city": 0.06408569311965505,
+      "daytime city": 0.07160313966710323,
+      "mixed outer": 0.2778414635301697,
+      "morning commute": 0.2471130915024476
+    },
+    "lift": [
+      {
+        "from": "JFK Airport",
+        "to": "Outside of NYC",
+        "support": 0.00172,
+        "confidence": 0.03958269407793802,
+        "lift": 11.341746154136969,
+        "n": 516
+      },
+      {
+        "from": "Manhattan Valley",
+        "to": "Upper West Side South",
+        "support": 0.0011833333333333333,
+        "confidence": 0.14627111660486197,
+        "lift": 4.882756757700967,
+        "n": 355
+      },
+      {
+        "from": "Upper West Side South",
+        "to": "Manhattan Valley",
+        "support": 0.0013366666666666666,
+        "confidence": 0.04409985703288244,
+        "lift": 4.691474152434302,
+        "n": 401
+      },
+      {
+        "from": "Yorkville West",
+        "to": "East Harlem South",
+        "support": 0.00102,
+        "confidence": 0.05157593123209169,
+        "lift": 4.479669765381444,
+        "n": 306
+      },
+      {
+        "from": "Yorkville East",
+        "to": "Lenox Hill East",
+        "support": 0.0013233333333333333,
+        "confidence": 0.09202596198423736,
+        "lift": 4.280941013377455,
+        "n": 397
+      }
+    ]
+  },
+  "trips": {
+    "planted": 500,
+    "rows": 100000,
+    "by_detector": {
+      "robust z": {
+        "fit_rows": 300000,
+        "fit_s": 0.03453141699992557,
+        "score_s": 0.0009644170004321495,
+        "average_precision": 0.20448944257137033,
+        "precision_at_100": 0.15,
+        "precision_at_500": 0.358,
+        "planted_or_explained_at_500": 1.0,
+        "recall_at_1000": 0.486,
+        "found_in_1000_by_kind": {
+          "miles x10": 0.96,
+          "miles / 10": 0.952,
+          "meter left on": 0.032
+        }
+      },
+      "Mahalanobis": {
+        "fit_rows": 300000,
+        "fit_s": 0.0070033750007496565,
+        "score_s": 0.0025137089996860595,
+        "average_precision": 0.3021622714625967,
+        "precision_at_100": 0.0,
+        "precision_at_500": 0.266,
+        "planted_or_explained_at_500": 0.968,
+        "recall_at_1000": 0.842,
+        "found_in_1000_by_kind": {
+          "fare x10": 1.0,
+          "miles / 10": 0.904,
+          "miles x10": 0.848,
+          "meter left on": 0.616
+        }
+      },
+      "Mahalanobis, robust (MCD)": {
+        "fit_rows": 20000,
+        "fit_s": 1.5513251250004032,
+        "score_s": 0.0023244590001922916,
+        "average_precision": 0.22540565340857793,
+        "precision_at_100": 0.0,
+        "precision_at_500": 0.25,
+        "planted_or_explained_at_500": 0.94,
+        "recall_at_1000": 0.46,
+        "found_in_1000_by_kind": {
+          "fare x10": 1.0,
+          "meter left on": 0.688,
+          "miles / 10": 0.104,
+          "miles x10": 0.048
+        }
+      },
+      "Isolation Forest": {
+        "fit_rows": 300000,
+        "fit_s": 0.447842208000111,
+        "score_s": 1.0046223340004872,
+        "average_precision": 0.06460257778196316,
+        "precision_at_100": 0.01,
+        "precision_at_500": 0.018,
+        "planted_or_explained_at_500": 0.908,
+        "recall_at_1000": 0.05,
+        "found_in_1000_by_kind": {
+          "miles x10": 0.112,
+          "meter left on": 0.056,
+          "miles / 10": 0.024,
+          "fare x10": 0.008
+        }
+      },
+      "LOF": {
+        "fit_rows": 30000,
+        "fit_s": 0.2091356659993835,
+        "score_s": 0.6463990000002013,
+        "average_precision": 0.40056929974781363,
+        "precision_at_100": 0.4,
+        "precision_at_500": 0.532,
+        "planted_or_explained_at_500": 0.81,
+        "recall_at_1000": 0.706,
+        "found_in_1000_by_kind": {
+          "fare x10": 0.992,
+          "miles x10": 0.96,
+          "meter left on": 0.848,
+          "miles / 10": 0.024
+        }
+      },
+      "one-class SVM": {
+        "fit_rows": 10000,
+        "fit_s": 0.03409704099976807,
+        "score_s": 0.4776093750006112,
+        "average_precision": 0.5517194801737995,
+        "precision_at_100": 0.56,
+        "precision_at_500": 0.584,
+        "planted_or_explained_at_500": 0.996,
+        "recall_at_1000": 0.938,
+        "found_in_1000_by_kind": {
+          "miles x10": 1.0,
+          "miles / 10": 0.976,
+          "meter left on": 0.912,
+          "fare x10": 0.864
+        }
+      },
+      "PCA reconstruction": {
+        "fit_rows": 300000,
+        "fit_s": 0.006516917000226385,
+        "score_s": 0.0051504169996405835,
+        "average_precision": 0.482366566590397,
+        "precision_at_100": 0.42,
+        "precision_at_500": 0.59,
+        "planted_or_explained_at_500": 0.992,
+        "recall_at_1000": 0.762,
+        "found_in_1000_by_kind": {
+          "miles x10": 1.0,
+          "miles / 10": 0.992,
+          "meter left on": 0.92,
+          "fare x10": 0.136
+        }
+      },
+      "autoencoder": {
+        "fit_rows": 30000,
+        "fit_s": 1.1740872500004116,
+        "score_s": 0.018643290999534656,
+        "average_precision": 0.45230690905896276,
+        "precision_at_100": 0.38,
+        "precision_at_500": 0.52,
+        "planted_or_explained_at_500": 0.992,
+        "recall_at_1000": 0.824,
+        "found_in_1000_by_kind": {
+          "meter left on": 0.96,
+          "miles x10": 0.96,
+          "miles / 10": 0.928,
+          "fare x10": 0.448
+        }
+      },
+      "Isolation Forest, ratio columns": {
+        "fit_rows": 300000,
+        "fit_s": 0.41688108300058957,
+        "score_s": 0.9531125829998928,
+        "average_precision": 0.2498518866492995,
+        "precision_at_100": 0.05,
+        "precision_at_500": 0.308,
+        "planted_or_explained_at_500": 0.988,
+        "recall_at_1000": 0.596,
+        "found_in_1000_by_kind": {
+          "miles / 10": 1.0,
+          "meter left on": 0.872,
+          "miles x10": 0.424,
+          "fare x10": 0.088
+        }
+      }
+    },
+    "corr_miles_fare": 0.924452776293841,
+    "reasons_all_trips": {
+      "no obvious reason": 0.96104,
+      "far longer than the route": 0.02014,
+      "distance too short for the route": 0.00862,
+      "far slower than the route": 0.00624,
+      "fare below the USD 3 meter start": 0.00292,
+      "fare far above miles and minutes": 0.00055,
+      "big fare, almost no distance": 0.00046,
+      "average speed over 65 mph": 3e-05
+    },
+    "top200_reasons": {
+      "robust z": {
+        "distance too short for the route": 94,
+        "far longer than the route": 90,
+        "big fare, almost no distance": 10,
+        "fare below the USD 3 meter start": 6
+      },
+      "Mahalanobis": {
+        "fare below the USD 3 meter start": 154,
+        "big fare, almost no distance": 27,
+        "distance too short for the route": 18,
+        "far slower than the route": 1
+      },
+      "Mahalanobis, robust (MCD)": {
+        "fare below the USD 3 meter start": 169,
+        "big fare, almost no distance": 27,
+        "distance too short for the route": 3,
+        "far slower than the route": 1
+      },
+      "Isolation Forest": {
+        "distance too short for the route": 98,
+        "far longer than the route": 85,
+        "big fare, almost no distance": 11,
+        "no obvious reason": 6
+      },
+      "LOF": {
+        "no obvious reason": 86,
+        "fare below the USD 3 meter start": 68,
+        "big fare, almost no distance": 17,
+        "fare far above miles and minutes": 11,
+        "distance too short for the route": 5,
+        "far slower than the route": 5,
+        "far longer than the route": 5,
+        "average speed over 65 mph": 3
+      },
+      "one-class SVM": {
+        "distance too short for the route": 90,
+        "fare below the USD 3 meter start": 45,
+        "big fare, almost no distance": 31,
+        "far longer than the route": 16,
+        "far slower than the route": 12,
+        "average speed over 65 mph": 2,
+        "fare far above miles and minutes": 2,
+        "no obvious reason": 2
+      },
+      "PCA reconstruction": {
+        "distance too short for the route": 82,
+        "fare below the USD 3 meter start": 78,
+        "big fare, almost no distance": 17,
+        "far slower than the route": 16,
+        "no obvious reason": 4,
+        "average speed over 65 mph": 3
+      },
+      "autoencoder": {
+        "fare below the USD 3 meter start": 89,
+        "distance too short for the route": 66,
+        "big fare, almost no distance": 22,
+        "far slower than the route": 16,
+        "no obvious reason": 4,
+        "average speed over 65 mph": 3
+      },
+      "Isolation Forest, ratio columns": {
+        "distance too short for the route": 132,
+        "big fare, almost no distance": 29,
+        "far longer than the route": 25,
+        "far slower than the route": 6,
+        "fare below the USD 3 meter start": 4,
+        "fare far above miles and minutes": 2,
+        "no obvious reason": 2
+      }
+    },
+    "overlap_top200_with_iforest": {
+      "robust z": 0.375,
+      "Mahalanobis": 0.065,
+      "Mahalanobis, robust (MCD)": 0.05,
+      "Isolation Forest": 1.0,
+      "LOF": 0.02,
+      "one-class SVM": 0.25,
+      "PCA reconstruction": 0.09,
+      "autoencoder": 0.085,
+      "Isolation Forest, ratio columns": 0.425
+    },
+    "in_all": 0,
+    "in_only_1": 363,
+    "in_any": 773,
+    "examples": [
+      {
+        "duration_min": 108.28333333333333,
+        "trip_distance": 28.71,
+        "fare_amount": 129.0,
+        "mph": 15.908265353239958,
+        "pair_median_min": 12.333333333333334,
+        "pair_median_miles": 2.13,
+        "pu_zone": "Morningside Heights",
+        "RatecodeID": 1.0,
+        "why": "far longer than the route"
+      },
+      {
+        "duration_min": 107.41666666666667,
+        "trip_distance": 28.35,
+        "fare_amount": 130.4,
+        "mph": 15.835531419705198,
+        "pair_median_min": 13.25,
+        "pair_median_miles": 2.955,
+        "pu_zone": "Central Harlem",
+        "RatecodeID": 1.0,
+        "why": "far longer than the route"
+      },
+      {
+        "duration_min": 72.61666666666666,
+        "trip_distance": 40.91,
+        "fare_amount": 150.0,
+        "mph": 33.80215744778518,
+        "pair_median_min": 12.133333333333333,
+        "pair_median_miles": 1.76,
+        "pu_zone": "N/A",
+        "RatecodeID": 1.0,
+        "why": "far longer than the route"
+      },
+      {
+        "duration_min": 1.1,
+        "trip_distance": 0.01,
+        "fare_amount": 3.0,
+        "mph": 0.5454545454545454,
+        "pair_median_min": 6.5,
+        "pair_median_miles": 0.54,
+        "pu_zone": "Times Sq/Theatre District",
+        "RatecodeID": 1.0,
+        "why": "distance too short for the route"
+      },
+      {
+        "duration_min": 1.1,
+        "trip_distance": 0.05,
+        "fare_amount": 3.0,
+        "mph": 2.7272727272727275,
+        "pair_median_min": 6.55,
+        "pair_median_miles": 1.04,
+        "pu_zone": "Upper East Side South",
+        "RatecodeID": 1.0,
+        "why": "distance too short for the route"
+      },
+      {
+        "duration_min": 82.45,
+        "trip_distance": 20.71,
+        "fare_amount": 100.3,
+        "mph": 15.070952092177077,
+        "pair_median_min": 10.066666666666666,
+        "pair_median_miles": 1.6,
+        "pu_zone": "Lincoln Square East",
+        "RatecodeID": 1.0,
+        "why": "far longer than the route"
+      },
+      {
+        "duration_min": 1.2166666666666666,
+        "trip_distance": 0.02,
+        "fare_amount": 3.7,
+        "mph": 0.9863013698630138,
+        "pair_median_min": 6.5,
+        "pair_median_miles": 0.54,
+        "pu_zone": "Times Sq/Theatre District",
+        "RatecodeID": 1.0,
+        "why": "distance too short for the route"
+      },
+      {
+        "duration_min": 1.15,
+        "trip_distance": 0.05,
+        "fare_amount": 3.7,
+        "mph": 2.6086956521739135,
+        "pair_median_min": 6.858333333333333,
+        "pair_median_miles": 2.5,
+        "pu_zone": "JFK Airport",
+        "RatecodeID": 1.0,
+        "why": "distance too short for the route"
+      },
+      {
+        "duration_min": 1.1833333333333333,
+        "trip_distance": 0.03,
+        "fare_amount": 3.7,
+        "mph": 1.5211267605633803,
+        "pair_median_min": 6.5,
+        "pair_median_miles": 0.54,
+        "pu_zone": "Times Sq/Theatre District",
+        "RatecodeID": 1.0,
+        "why": "distance too short for the route"
+      },
+      {
+        "duration_min": 1.0166666666666666,
+        "trip_distance": 0.01,
+        "fare_amount": 3.7,
+        "mph": 0.5901639344262296,
+        "pair_median_min": 4.241666666666667,
+        "pair_median_miles": 0.56,
+        "pu_zone": "Lenox Hill East",
+        "RatecodeID": 1.0,
+        "why": "distance too short for the route"
+      },
+      {
+        "duration_min": 1.0833333333333333,
+        "trip_distance": 0.04,
+        "fare_amount": 3.7,
+        "mph": 2.2153846153846155,
+        "pair_median_min": 5.616666666666666,
+        "pair_median_miles": 0.55,
+        "pu_zone": "Penn Station/Madison Sq West",
+        "RatecodeID": 1.0,
+        "why": "distance too short for the route"
+      },
+      {
+        "duration_min": 1.0166666666666666,
+        "trip_distance": 0.06,
+        "fare_amount": 3.7,
+        "mph": 3.5409836065573774,
+        "pair_median_min": 6.5,
+        "pair_median_miles": 0.54,
+        "pu_zone": "Times Sq/Theatre District",
+        "RatecodeID": 1.0,
+        "why": "distance too short for the route"
+      }
+    ],
+    "fare_below_3": {
+      "april_rows": 300,
+      "payment_type_0": 0.9733333333333334,
+      "median_miles": 2.925,
+      "median_fare": 1.0,
+      "share_of_type_0_trips": 0.025298908334777336
+    },
+    "sketch_points": [
+      [
+        5.2,
+        23.42
+      ],
+      [
+        1.2,
+        10.35
+      ],
+      [
+        7.16,
+        25.1
+      ],
+      [
+        0.66,
+        4.0
+      ],
+      [
+        2.8,
+        13.4
+      ],
+      [
+        17.74,
+        30.82
+      ],
+      [
+        3.22,
+        15.75
+      ],
+      [
+        2.32,
+        12.2
+      ],
+      [
+        0.81,
+        11.18
+      ],
+      [
+        2.28,
+        6.68
+      ],
+      [
+        3.84,
+        16.62
+      ],
+      [
+        1.16,
+        9.6
+      ],
+      [
+        4.19,
+        20.68
+      ],
+      [
+        2.1,
+        19.92
+      ],
+      [
+        1.55,
+        14.72
+      ],
+      [
+        4.06,
+        20.1
+      ],
+      [
+        15.03,
+        38.5
+      ],
+      [
+        1.79,
+        7.83
+      ],
+      [
+        3.0,
+        14.08
+      ],
+      [
+        0.69,
+        4.88
+      ],
+      [
+        2.04,
+        15.02
+      ],
+      [
+        2.17,
+        14.35
+      ],
+      [
+        1.13,
+        5.62
+      ],
+      [
+        3.75,
+        32.55
+      ],
+      [
+        2.92,
+        17.23
+      ],
+      [
+        1.38,
+        10.53
+      ],
+      [
+        1.82,
+        18.42
+      ],
+      [
+        3.23,
+        17.77
+      ],
+      [
+        2.1,
+        22.43
+      ],
+      [
+        0.71,
+        3.75
+      ],
+      [
+        1.6,
+        25.78
+      ],
+      [
+        1.96,
+        12.1
+      ],
+      [
+        2.1,
+        16.47
+      ],
+      [
+        1.16,
+        9.17
+      ],
+      [
+        0.7,
+        5.05
+      ],
+      [
+        9.59,
+        25.32
+      ],
+      [
+        1.93,
+        12.22
+      ],
+      [
+        2.3,
+        7.9
+      ],
+      [
+        1.8,
+        5.95
+      ],
+      [
+        1.29,
+        8.5
+      ],
+      [
+        0.91,
+        6.28
+      ],
+      [
+        1.0,
+        6.87
+      ],
+      [
+        1.2,
+        6.1
+      ],
+      [
+        0.9,
+        4.23
+      ],
+      [
+        3.3,
+        20.73
+      ],
+      [
+        20.5,
+        59.45
+      ],
+      [
+        2.12,
+        21.72
+      ],
+      [
+        1.8,
+        9.28
+      ],
+      [
+        3.01,
+        12.88
+      ],
+      [
+        0.68,
+        3.97
+      ],
+      [
+        1.19,
+        11.4
+      ],
+      [
+        1.1,
+        9.18
+      ],
+      [
+        1.98,
+        9.73
+      ],
+      [
+        1.59,
+        9.68
+      ],
+      [
+        1.94,
+        21.13
+      ],
+      [
+        1.8,
+        13.22
+      ],
+      [
+        2.4,
+        15.13
+      ],
+      [
+        1.11,
+        15.78
+      ],
+      [
+        1.47,
+        8.92
+      ],
+      [
+        23.1,
+        37.32
+      ],
+      [
+        0.81,
+        13.77
+      ],
+      [
+        3.62,
+        18.28
+      ],
+      [
+        1.92,
+        17.02
+      ],
+      [
+        1.87,
+        10.68
+      ],
+      [
+        2.03,
+        8.87
+      ],
+      [
+        5.21,
+        23.2
+      ],
+      [
+        0.4,
+        2.57
+      ],
+      [
+        2.19,
+        12.07
+      ],
+      [
+        0.44,
+        1.65
+      ],
+      [
+        2.15,
+        15.1
+      ],
+      [
+        1.5,
+        14.45
+      ],
+      [
+        3.81,
+        25.68
+      ],
+      [
+        1.1,
+        8.18
+      ],
+      [
+        1.44,
+        10.32
+      ],
+      [
+        5.51,
+        26.0
+      ],
+      [
+        10.96,
+        30.12
+      ],
+      [
+        0.83,
+        31.97
+      ],
+      [
+        1.91,
+        12.7
+      ],
+      [
+        1.7,
+        18.42
+      ],
+      [
+        2.37,
+        16.1
+      ],
+      [
+        1.9,
+        10.47
+      ],
+      [
+        2.67,
+        16.12
+      ],
+      [
+        0.55,
+        3.12
+      ],
+      [
+        7.28,
+        22.8
+      ],
+      [
+        2.77,
+        16.55
+      ],
+      [
+        1.07,
+        3.85
+      ],
+      [
+        15.9,
+        32.02
+      ],
+      [
+        3.63,
+        18.5
+      ],
+      [
+        0.52,
+        3.23
+      ],
+      [
+        1.1,
+        6.72
+      ],
+      [
+        32.57,
+        48.28
+      ],
+      [
+        0.79,
+        4.97
+      ],
+      [
+        0.5,
+        6.98
+      ],
+      [
+        2.68,
+        20.0
+      ],
+      [
+        1.4,
+        13.28
+      ],
+      [
+        1.17,
+        7.28
+      ],
+      [
+        1.59,
+        9.6
+      ],
+      [
+        2.02,
+        21.27
+      ],
+      [
+        0.7,
+        5.72
+      ],
+      [
+        0.6,
+        7.6
+      ],
+      [
+        14.35,
+        33.02
+      ],
+      [
+        1.65,
+        19.7
+      ],
+      [
+        13.2,
+        49.82
+      ],
+      [
+        0.4,
+        3.05
+      ],
+      [
+        1.62,
+        5.25
+      ],
+      [
+        1.21,
+        9.0
+      ],
+      [
+        1.62,
+        8.92
+      ],
+      [
+        3.1,
+        19.23
+      ],
+      [
+        0.64,
+        2.52
+      ],
+      [
+        16.2,
+        41.6
+      ],
+      [
+        0.9,
+        6.23
+      ],
+      [
+        1.61,
+        8.88
+      ],
+      [
+        0.7,
+        5.58
+      ],
+      [
+        1.16,
+        10.3
+      ],
+      [
+        8.72,
+        16.35
+      ],
+      [
+        1.1,
+        9.45
+      ],
+      [
+        1.87,
+        13.83
+      ],
+      [
+        1.1,
+        19.35
+      ],
+      [
+        2.38,
+        14.95
+      ],
+      [
+        2.42,
+        20.17
+      ],
+      [
+        1.59,
+        9.52
+      ],
+      [
+        1.58,
+        15.3
+      ],
+      [
+        18.05,
+        42.68
+      ],
+      [
+        18.13,
+        63.67
+      ],
+      [
+        4.9,
+        23.23
+      ],
+      [
+        0.9,
+        6.83
+      ],
+      [
+        1.3,
+        9.48
+      ],
+      [
+        2.13,
+        12.72
+      ],
+      [
+        0.5,
+        8.2
+      ],
+      [
+        2.24,
+        16.03
+      ],
+      [
+        5.63,
+        19.63
+      ],
+      [
+        16.89,
+        32.22
+      ],
+      [
+        0.96,
+        5.57
+      ],
+      [
+        16.1,
+        41.62
+      ],
+      [
+        3.95,
+        16.32
+      ],
+      [
+        2.9,
+        15.88
+      ],
+      [
+        0.97,
+        3.45
+      ],
+      [
+        0.8,
+        14.68
+      ],
+      [
+        1.1,
+        6.28
+      ],
+      [
+        1.11,
+        8.8
+      ],
+      [
+        2.43,
+        11.72
+      ],
+      [
+        15.24,
+        37.1
+      ],
+      [
+        1.49,
+        12.97
+      ],
+      [
+        4.4,
+        22.33
+      ],
+      [
+        1.87,
+        7.92
+      ],
+      [
+        4.61,
+        21.42
+      ],
+      [
+        2.17,
+        13.05
+      ],
+      [
+        0.8,
+        6.22
+      ],
+      [
+        1.43,
+        7.1
+      ],
+      [
+        8.43,
+        20.53
+      ],
+      [
+        1.17,
+        8.27
+      ],
+      [
+        5.5,
+        12.32
+      ],
+      [
+        5.19,
+        16.55
+      ],
+      [
+        1.12,
+        5.2
+      ],
+      [
+        6.9,
+        26.7
+      ],
+      [
+        0.5,
+        6.97
+      ],
+      [
+        1.0,
+        11.5
+      ],
+      [
+        1.56,
+        14.17
+      ],
+      [
+        2.81,
+        14.0
+      ],
+      [
+        1.32,
+        5.25
+      ],
+      [
+        4.77,
+        26.4
+      ],
+      [
+        3.54,
+        23.38
+      ],
+      [
+        2.98,
+        24.9
+      ],
+      [
+        2.21,
+        11.48
+      ],
+      [
+        2.03,
+        11.38
+      ],
+      [
+        1.38,
+        12.32
+      ],
+      [
+        1.8,
+        8.6
+      ],
+      [
+        1.1,
+        18.73
+      ],
+      [
+        3.35,
+        10.35
+      ],
+      [
+        0.79,
+        7.0
+      ],
+      [
+        1.57,
+        8.27
+      ],
+      [
+        1.3,
+        12.17
+      ],
+      [
+        0.9,
+        11.72
+      ],
+      [
+        2.58,
+        8.17
+      ],
+      [
+        10.41,
+        34.45
+      ],
+      [
+        6.3,
+        45.37
+      ],
+      [
+        3.29,
+        22.23
+      ],
+      [
+        2.24,
+        14.43
+      ],
+      [
+        2.03,
+        10.02
+      ],
+      [
+        1.0,
+        8.97
+      ],
+      [
+        1.5,
+        10.38
+      ],
+      [
+        1.09,
+        5.88
+      ],
+      [
+        1.19,
+        7.07
+      ],
+      [
+        1.69,
+        16.22
+      ],
+      [
+        2.6,
+        20.1
+      ],
+      [
+        3.18,
+        15.0
+      ],
+      [
+        19.3,
+        69.22
+      ],
+      [
+        2.5,
+        12.52
+      ],
+      [
+        5.15,
+        37.7
+      ],
+      [
+        1.45,
+        3.8
+      ],
+      [
+        2.04,
+        13.7
+      ],
+      [
+        22.7,
+        65.07
+      ],
+      [
+        2.4,
+        17.38
+      ],
+      [
+        1.9,
+        13.35
+      ],
+      [
+        8.16,
+        19.13
+      ],
+      [
+        0.39,
+        5.72
+      ],
+      [
+        1.21,
+        15.57
+      ],
+      [
+        2.47,
+        12.25
+      ],
+      [
+        1.4,
+        8.03
+      ],
+      [
+        1.19,
+        7.7
+      ],
+      [
+        2.2,
+        12.08
+      ],
+      [
+        1.01,
+        5.47
+      ],
+      [
+        1.51,
+        12.37
+      ],
+      [
+        1.96,
+        25.07
+      ],
+      [
+        1.33,
+        5.1
+      ],
+      [
+        3.31,
+        15.67
+      ],
+      [
+        0.78,
+        4.2
+      ],
+      [
+        10.51,
+        15.27
+      ],
+      [
+        2.6,
+        7.9
+      ],
+      [
+        3.18,
+        12.58
+      ],
+      [
+        3.33,
+        12.17
+      ],
+      [
+        1.13,
+        6.43
+      ],
+      [
+        1.1,
+        13.42
+      ],
+      [
+        11.35,
+        27.67
+      ],
+      [
+        1.0,
+        12.25
+      ],
+      [
+        1.04,
+        13.18
+      ],
+      [
+        0.78,
+        4.75
+      ],
+      [
+        3.38,
+        15.2
+      ],
+      [
+        1.3,
+        9.62
+      ],
+      [
+        4.7,
+        15.4
+      ],
+      [
+        4.27,
+        25.48
+      ],
+      [
+        0.8,
+        5.98
+      ],
+      [
+        2.9,
+        26.82
+      ],
+      [
+        12.73,
+        36.88
+      ],
+      [
+        9.25,
+        34.47
+      ],
+      [
+        0.44,
+        3.13
+      ],
+      [
+        10.1,
+        35.38
+      ],
+      [
+        3.31,
+        16.0
+      ],
+      [
+        18.05,
+        41.6
+      ],
+      [
+        12.04,
+        46.28
+      ],
+      [
+        11.8,
+        69.25
+      ],
+      [
+        17.38,
+        53.13
+      ],
+      [
+        6.23,
+        28.02
+      ],
+      [
+        2.28,
+        13.53
+      ],
+      [
+        1.98,
+        16.83
+      ],
+      [
+        1.2,
+        4.5
+      ],
+      [
+        2.91,
+        15.65
+      ],
+      [
+        6.2,
+        23.28
+      ],
+      [
+        2.32,
+        12.98
+      ],
+      [
+        1.05,
+        8.18
+      ],
+      [
+        0.28,
+        2.13
+      ],
+      [
+        3.3,
+        21.4
+      ],
+      [
+        6.19,
+        18.82
+      ],
+      [
+        2.33,
+        16.43
+      ],
+      [
+        3.27,
+        18.38
+      ],
+      [
+        1.82,
+        20.05
+      ],
+      [
+        1.9,
+        22.32
+      ],
+      [
+        1.94,
+        14.35
+      ],
+      [
+        2.5,
+        18.2
+      ],
+      [
+        0.74,
+        3.67
+      ],
+      [
+        1.4,
+        9.62
+      ],
+      [
+        1.2,
+        5.73
+      ],
+      [
+        0.7,
+        8.93
+      ],
+      [
+        1.9,
+        11.53
+      ],
+      [
+        3.82,
+        24.02
+      ],
+      [
+        1.39,
+        8.37
+      ],
+      [
+        1.8,
+        11.63
+      ],
+      [
+        2.83,
+        14.83
+      ],
+      [
+        1.05,
+        14.62
+      ],
+      [
+        1.8,
+        18.25
+      ],
+      [
+        1.28,
+        5.33
+      ],
+      [
+        1.63,
+        17.98
+      ],
+      [
+        0.7,
+        4.73
+      ],
+      [
+        8.15,
+        48.5
+      ],
+      [
+        1.15,
+        10.25
+      ],
+      [
+        1.18,
+        10.32
+      ],
+      [
+        3.11,
+        13.83
+      ],
+      [
+        1.2,
+        6.45
+      ],
+      [
+        2.59,
+        12.63
+      ],
+      [
+        8.2,
+        16.83
+      ],
+      [
+        2.45,
+        7.58
+      ],
+      [
+        3.52,
+        32.97
+      ],
+      [
+        0.78,
+        6.33
+      ],
+      [
+        3.38,
+        22.72
+      ],
+      [
+        0.95,
+        7.98
+      ],
+      [
+        1.5,
+        8.5
+      ],
+      [
+        8.48,
+        27.0
+      ],
+      [
+        0.67,
+        8.28
+      ],
+      [
+        1.25,
+        11.32
+      ],
+      [
+        2.6,
+        14.6
+      ],
+      [
+        1.3,
+        4.52
+      ],
+      [
+        8.03,
+        19.8
+      ],
+      [
+        14.88,
+        44.07
+      ],
+      [
+        1.28,
+        7.55
+      ],
+      [
+        6.0,
+        33.23
+      ],
+      [
+        0.9,
+        3.77
+      ],
+      [
+        2.58,
+        22.28
+      ],
+      [
+        0.5,
+        8.95
+      ],
+      [
+        0.73,
+        5.1
+      ],
+      [
+        1.57,
+        8.05
+      ],
+      [
+        11.66,
+        11.2
+      ],
+      [
+        1.7,
+        11.0
+      ],
+      [
+        0.76,
+        9.65
+      ],
+      [
+        1.69,
+        31.62
+      ],
+      [
+        17.0,
+        45.8
+      ],
+      [
+        2.21,
+        9.28
+      ],
+      [
+        3.08,
+        15.67
+      ],
+      [
+        1.47,
+        10.62
+      ],
+      [
+        3.44,
+        12.72
+      ],
+      [
+        6.65,
+        28.3
+      ],
+      [
+        1.68,
+        11.05
+      ],
+      [
+        2.74,
+        23.18
+      ],
+      [
+        9.99,
+        21.65
+      ],
+      [
+        1.48,
+        12.52
+      ],
+      [
+        5.97,
+        34.42
+      ],
+      [
+        1.54,
+        13.78
+      ],
+      [
+        0.93,
+        5.15
+      ],
+      [
+        2.99,
+        21.78
+      ],
+      [
+        1.14,
+        5.75
+      ],
+      [
+        0.5,
+        5.58
+      ],
+      [
+        0.75,
+        5.0
+      ],
+      [
+        0.76,
+        18.67
+      ],
+      [
+        9.7,
+        27.73
+      ],
+      [
+        10.7,
+        43.15
+      ],
+      [
+        0.5,
+        6.93
+      ],
+      [
+        0.99,
+        5.6
+      ],
+      [
+        1.38,
+        5.85
+      ],
+      [
+        4.21,
+        23.93
+      ],
+      [
+        10.43,
+        19.1
+      ],
+      [
+        18.9,
+        42.15
+      ],
+      [
+        2.25,
+        19.33
+      ],
+      [
+        1.45,
+        8.83
+      ],
+      [
+        10.37,
+        34.28
+      ],
+      [
+        2.2,
+        17.4
+      ],
+      [
+        0.69,
+        11.25
+      ],
+      [
+        1.75,
+        12.23
+      ],
+      [
+        2.22,
+        19.17
+      ],
+      [
+        0.74,
+        9.98
+      ],
+      [
+        2.0,
+        17.2
+      ],
+      [
+        1.95,
+        17.1
+      ],
+      [
+        0.93,
+        8.75
+      ],
+      [
+        1.39,
+        9.75
+      ],
+      [
+        1.17,
+        6.88
+      ],
+      [
+        3.07,
+        13.73
+      ],
+      [
+        1.5,
+        9.37
+      ],
+      [
+        0.66,
+        4.8
+      ],
+      [
+        1.52,
+        6.72
+      ],
+      [
+        0.34,
+        1.62
+      ],
+      [
+        2.0,
+        11.48
+      ],
+      [
+        1.17,
+        5.75
+      ],
+      [
+        4.92,
+        17.8
+      ],
+      [
+        1.1,
+        8.25
+      ],
+      [
+        10.84,
+        23.43
+      ],
+      [
+        1.73,
+        7.67
+      ],
+      [
+        0.97,
+        6.95
+      ],
+      [
+        3.61,
+        33.15
+      ],
+      [
+        0.41,
+        4.05
+      ],
+      [
+        1.69,
+        6.4
+      ],
+      [
+        1.34,
+        10.95
+      ],
+      [
+        2.2,
+        8.83
+      ],
+      [
+        1.3,
+        8.12
+      ],
+      [
+        1.61,
+        3.98
+      ],
+      [
+        1.33,
+        8.9
+      ],
+      [
+        1.28,
+        8.65
+      ],
+      [
+        0.96,
+        5.63
+      ],
+      [
+        1.2,
+        6.4
+      ],
+      [
+        6.31,
+        16.9
+      ],
+      [
+        0.72,
+        7.0
+      ],
+      [
+        1.49,
+        11.23
+      ],
+      [
+        2.54,
+        16.1
+      ],
+      [
+        10.6,
+        31.53
+      ],
+      [
+        1.96,
+        10.65
+      ],
+      [
+        1.64,
+        11.7
+      ],
+      [
+        1.32,
+        12.75
+      ],
+      [
+        0.79,
+        8.1
+      ],
+      [
+        10.81,
+        38.28
+      ],
+      [
+        12.51,
+        30.78
+      ],
+      [
+        3.78,
+        33.35
+      ],
+      [
+        0.99,
+        9.37
+      ],
+      [
+        2.27,
+        14.0
+      ],
+      [
+        1.3,
+        9.03
+      ],
+      [
+        1.54,
+        10.67
+      ],
+      [
+        0.9,
+        4.72
+      ],
+      [
+        3.0,
+        23.8
+      ],
+      [
+        5.83,
+        14.67
+      ],
+      [
+        2.8,
+        15.6
+      ],
+      [
+        1.83,
+        10.02
+      ],
+      [
+        1.1,
+        9.0
+      ],
+      [
+        1.16,
+        9.73
+      ],
+      [
+        0.69,
+        3.52
+      ],
+      [
+        1.78,
+        7.72
+      ],
+      [
+        1.55,
+        11.3
+      ],
+      [
+        2.36,
+        11.48
+      ],
+      [
+        3.28,
+        27.08
+      ],
+      [
+        0.53,
+        5.67
+      ],
+      [
+        6.6,
+        20.28
+      ],
+      [
+        2.03,
+        18.03
+      ],
+      [
+        0.68,
+        2.85
+      ],
+      [
+        5.2,
+        21.33
+      ],
+      [
+        1.77,
+        10.3
+      ],
+      [
+        1.92,
+        12.45
+      ],
+      [
+        1.71,
+        12.55
+      ],
+      [
+        1.7,
+        19.05
+      ],
+      [
+        0.6,
+        2.17
+      ],
+      [
+        4.47,
+        29.95
+      ],
+      [
+        0.89,
+        10.52
+      ],
+      [
+        5.3,
+        13.75
+      ],
+      [
+        2.61,
+        11.67
+      ],
+      [
+        16.7,
+        34.03
+      ],
+      [
+        2.29,
+        22.28
+      ],
+      [
+        8.87,
+        18.82
+      ],
+      [
+        1.2,
+        8.35
+      ],
+      [
+        1.49,
+        7.93
+      ],
+      [
+        1.56,
+        16.62
+      ],
+      [
+        0.69,
+        3.4
+      ],
+      [
+        0.87,
+        6.22
+      ],
+      [
+        2.5,
+        18.12
+      ],
+      [
+        3.8,
+        21.73
+      ],
+      [
+        5.92,
+        19.22
+      ],
+      [
+        1.49,
+        12.9
+      ],
+      [
+        2.8,
+        22.25
+      ],
+      [
+        1.08,
+        7.47
+      ],
+      [
+        2.74,
+        16.42
+      ],
+      [
+        3.87,
+        21.97
+      ],
+      [
+        1.2,
+        11.83
+      ],
+      [
+        3.28,
+        38.07
+      ],
+      [
+        3.7,
+        19.58
+      ],
+      [
+        1.4,
+        9.35
+      ],
+      [
+        1.3,
+        16.82
+      ],
+      [
+        1.07,
+        8.03
+      ],
+      [
+        0.8,
+        7.03
+      ],
+      [
+        5.5,
+        40.08
+      ],
+      [
+        6.6,
+        21.0
+      ],
+      [
+        1.52,
+        6.57
+      ],
+      [
+        2.53,
+        13.62
+      ],
+      [
+        3.19,
+        30.8
+      ],
+      [
+        0.9,
+        6.02
+      ],
+      [
+        0.5,
+        6.1
+      ],
+      [
+        0.85,
+        4.82
+      ],
+      [
+        2.12,
+        13.58
+      ],
+      [
+        4.97,
+        28.22
+      ],
+      [
+        1.4,
+        7.45
+      ],
+      [
+        3.51,
+        18.43
+      ],
+      [
+        5.05,
+        36.95
+      ],
+      [
+        1.13,
+        13.75
+      ],
+      [
+        1.5,
+        8.43
+      ],
+      [
+        0.86,
+        11.68
+      ],
+      [
+        1.1,
+        10.18
+      ],
+      [
+        5.0,
+        19.53
+      ],
+      [
+        1.4,
+        10.33
+      ],
+      [
+        9.5,
+        36.65
+      ],
+      [
+        6.1,
+        26.78
+      ],
+      [
+        1.82,
+        8.95
+      ],
+      [
+        1.75,
+        17.22
+      ],
+      [
+        1.02,
+        9.93
+      ],
+      [
+        1.31,
+        10.03
+      ],
+      [
+        1.18,
+        9.27
+      ],
+      [
+        1.2,
+        9.33
+      ],
+      [
+        2.2,
+        18.57
+      ],
+      [
+        2.92,
+        16.25
+      ]
+    ],
+    "sketch_mean": [
+      0.6881518443495215,
+      2.489478029671552
+    ],
+    "sketch_cov": [
+      [
+        0.8806552227906863,
+        0.5686365355418272
+      ],
+      [
+        0.5686365355418272,
+        0.5083821619543512
+      ]
+    ],
+    "inside_box_outside_ellipse": 282,
+    "sketch_trip": {
+      "miles": 0.28,
+      "minutes": 68.76666666666667,
+      "route_miles": 12.8,
+      "route_min": 38.0,
+      "z": [
+        -2.0897839331925616,
+        2.44210583922334
+      ],
+      "mahalanobis": 8.271652021814429,
+      "zone": "Springfield Gardens South"
+    },
+    "sketch_low_fare": [
+      [
+        1.03,
+        1.0
+      ],
+      [
+        3.79,
+        0.58
+      ],
+      [
+        2.1,
+        0.04
+      ],
+      [
+        3.45,
+        0.74
+      ],
+      [
+        1.79,
+        1.0
+      ],
+      [
+        1.64,
+        0.92
+      ],
+      [
+        6.72,
+        2.33
+      ],
+      [
+        4.56,
+        2.24
+      ],
+      [
+        3.3,
+        0.78
+      ],
+      [
+        1.6,
+        0.02
+      ],
+      [
+        3.58,
+        0.53
+      ],
+      [
+        3.56,
+        2.32
+      ],
+      [
+        2.15,
+        1.0
+      ],
+      [
+        1.24,
+        0.17
+      ],
+      [
+        2.91,
+        0.3
+      ],
+      [
+        2.95,
+        0.89
+      ],
+      [
+        3.21,
+        0.74
+      ],
+      [
+        0.8,
+        1.0
+      ],
+      [
+        0.55,
+        0.93
+      ],
+      [
+        3.9,
+        0.05
+      ],
+      [
+        6.17,
+        1.6
+      ],
+      [
+        2.29,
+        1.38
+      ],
+      [
+        2.59,
+        2.26
+      ],
+      [
+        4.28,
+        1.33
+      ],
+      [
+        2.59,
+        1.95
+      ],
+      [
+        2.5,
+        0.55
+      ],
+      [
+        3.14,
+        0.29
+      ],
+      [
+        5.25,
+        0.8
+      ],
+      [
+        3.0,
+        0.8
+      ],
+      [
+        6.42,
+        1.7
+      ],
+      [
+        3.19,
+        0.45
+      ],
+      [
+        1.2,
+        1.5
+      ],
+      [
+        5.19,
+        1.44
+      ],
+      [
+        2.11,
+        1.15
+      ],
+      [
+        5.0,
+        2.74
+      ],
+      [
+        5.17,
+        0.17
+      ],
+      [
+        2.28,
+        0.34
+      ],
+      [
+        4.51,
+        2.59
+      ],
+      [
+        1.1,
+        1.74
+      ],
+      [
+        2.93,
+        1.2
+      ],
+      [
+        3.06,
+        0.79
+      ],
+      [
+        2.16,
+        1.0
+      ],
+      [
+        7.45,
+        0.01
+      ],
+      [
+        0.29,
+        0.5
+      ],
+      [
+        4.78,
+        2.68
+      ],
+      [
+        2.21,
+        1.0
+      ],
+      [
+        2.18,
+        0.15
+      ],
+      [
+        4.83,
+        0.44
+      ],
+      [
+        3.78,
+        1.03
+      ],
+      [
+        3.81,
+        2.14
+      ],
+      [
+        9.64,
+        1.0
+      ],
+      [
+        3.29,
+        1.08
+      ],
+      [
+        1.62,
+        1.2
+      ],
+      [
+        2.5,
+        0.51
+      ],
+      [
+        6.04,
+        1.79
+      ],
+      [
+        2.52,
+        1.5
+      ],
+      [
+        1.07,
+        1.0
+      ],
+      [
+        3.44,
+        0.56
+      ],
+      [
+        2.5,
+        0.05
+      ],
+      [
+        6.19,
+        0.39
+      ]
+    ],
+    "sketch_corr": 0.849838986998113
+  },
+  "shapes": {
+    "round": {
+      "points": [
+        [
+          0.77,
+          -0.44
+        ],
+        [
+          -1.27,
+          -1.01
+        ],
+        [
+          -0.14,
+          1.39
+        ],
+        [
+          -0.92,
+          -0.18
+        ],
+        [
+          -0.84,
+          -1.13
+        ],
+        [
+          -0.03,
+          1.08
+        ],
+        [
+          -0.74,
+          -1.21
+        ],
+        [
+          -0.25,
+          1.31
+        ],
+        [
+          1.14,
+          -1.01
+        ],
+        [
+          -1.05,
+          -0.97
+        ],
+        [
+          -1.62,
+          -0.62
+        ],
+        [
+          -1.12,
+          -0.24
+        ],
+        [
+          1.13,
+          -0.13
+        ],
+        [
+          1.15,
+          -0.37
+        ],
+        [
+          -1.51,
+          -0.54
+        ],
+        [
+          -1.49,
+          -1.05
+        ],
+        [
+          0.24,
+          1.44
+        ],
+        [
+          -1.02,
+          -0.44
+        ],
+        [
+          1.26,
+          -0.37
+        ],
+        [
+          -1.54,
+          -0.37
+        ],
+        [
+          -1.25,
+          -1.36
+        ],
+        [
+          1.0,
+          -1.03
+        ],
+        [
+          1.01,
+          -0.5
+        ],
+        [
+          0.25,
+          1.19
+        ],
+        [
+          -0.09,
+          0.83
+        ],
+        [
+          1.47,
+          -0.68
+        ],
+        [
+          1.15,
+          -0.64
+        ],
+        [
+          2.08,
+          -0.49
+        ],
+        [
+          -1.1,
+          -1.05
+        ],
+        [
+          -0.2,
+          1.22
+        ],
+        [
+          1.03,
+          -0.64
+        ],
+        [
+          1.6,
+          -0.41
+        ],
+        [
+          -0.57,
+          -0.76
+        ],
+        [
+          1.85,
+          -0.06
+        ],
+        [
+          0.23,
+          0.93
+        ],
+        [
+          1.47,
+          -0.3
+        ],
+        [
+          0.23,
+          1.28
+        ],
+        [
+          -0.04,
+          1.21
+        ],
+        [
+          -0.51,
+          0.67
+        ],
+        [
+          -1.47,
+          -0.91
+        ],
+        [
+          -1.38,
+          -1.18
+        ],
+        [
+          0.93,
+          -0.47
+        ],
+        [
+          -1.83,
+          -0.93
+        ],
+        [
+          0.1,
+          1.25
+        ],
+        [
+          -1.14,
+          -0.24
+        ],
+        [
+          -0.2,
+          2.05
+        ],
+        [
+          0.45,
+          0.43
+        ],
+        [
+          1.18,
+          -0.32
+        ],
+        [
+          -1.16,
+          -0.96
+        ],
+        [
+          0.68,
+          0.01
+        ],
+        [
+          -0.73,
+          -0.55
+        ],
+        [
+          -0.01,
+          1.77
+        ],
+        [
+          -1.3,
+          -0.79
+        ],
+        [
+          0.49,
+          -0.79
+        ],
+        [
+          1.46,
+          -0.3
+        ],
+        [
+          -1.26,
+          -0.87
+        ],
+        [
+          -0.33,
+          1.87
+        ],
+        [
+          0.89,
+          -0.1
+        ],
+        [
+          1.15,
+          -0.27
+        ],
+        [
+          -0.04,
+          1.65
+        ],
+        [
+          1.12,
+          0.18
+        ],
+        [
+          -0.35,
+          1.78
+        ],
+        [
+          -0.19,
+          1.81
+        ],
+        [
+          1.33,
+          -0.73
+        ],
+        [
+          -0.91,
+          -0.61
+        ],
+        [
+          1.02,
+          -0.17
+        ],
+        [
+          1.09,
+          -0.9
+        ],
+        [
+          0.94,
+          -0.22
+        ],
+        [
+          1.76,
+          -0.23
+        ],
+        [
+          -0.77,
+          -0.26
+        ],
+        [
+          -0.24,
+          1.28
+        ],
+        [
+          1.0,
+          -0.53
+        ],
+        [
+          -0.7,
+          -0.46
+        ],
+        [
+          -0.0,
+          1.14
+        ],
+        [
+          1.4,
+          -0.65
+        ],
+        [
+          -0.0,
+          1.09
+        ],
+        [
+          0.98,
+          -0.98
+        ],
+        [
+          -0.86,
+          -1.12
+        ],
+        [
+          -1.42,
+          -0.53
+        ],
+        [
+          0.91,
+          -0.44
+        ],
+        [
+          1.0,
+          -0.71
+        ],
+        [
+          0.23,
+          1.23
+        ],
+        [
+          -1.37,
+          -0.83
+        ],
+        [
+          0.83,
+          -0.37
+        ],
+        [
+          -1.04,
+          1.23
+        ],
+        [
+          -0.11,
+          1.01
+        ],
+        [
+          0.07,
+          1.92
+        ],
+        [
+          0.76,
+          -0.51
+        ],
+        [
+          -1.19,
+          -1.43
+        ],
+        [
+          -1.04,
+          -1.47
+        ],
+        [
+          0.24,
+          1.86
+        ],
+        [
+          -0.29,
+          1.17
+        ],
+        [
+          -0.35,
+          1.0
+        ],
+        [
+          1.4,
+          -0.36
+        ],
+        [
+          -0.86,
+          -0.89
+        ],
+        [
+          -0.01,
+          0.83
+        ],
+        [
+          0.51,
+          0.82
+        ],
+        [
+          -1.39,
+          -0.71
+        ],
+        [
+          -0.34,
+          0.87
+        ],
+        [
+          0.82,
+          1.31
+        ],
+        [
+          0.13,
+          1.69
+        ],
+        [
+          -2.05,
+          -1.16
+        ],
+        [
+          -0.44,
+          1.17
+        ],
+        [
+          -1.33,
+          -0.91
+        ],
+        [
+          1.04,
+          -0.22
+        ],
+        [
+          -1.34,
+          -1.65
+        ],
+        [
+          1.14,
+          -0.38
+        ],
+        [
+          0.92,
+          -1.05
+        ],
+        [
+          0.37,
+          1.53
+        ],
+        [
+          -0.09,
+          0.79
+        ],
+        [
+          0.95,
+          -0.32
+        ],
+        [
+          -1.17,
+          -0.11
+        ],
+        [
+          0.87,
+          -0.43
+        ],
+        [
+          0.9,
+          -0.01
+        ],
+        [
+          1.32,
+          -0.51
+        ],
+        [
+          -0.47,
+          -0.69
+        ],
+        [
+          -1.27,
+          -1.04
+        ],
+        [
+          1.53,
+          -0.25
+        ],
+        [
+          1.37,
+          -0.62
+        ],
+        [
+          0.96,
+          -0.71
+        ],
+        [
+          0.17,
+          0.6
+        ],
+        [
+          0.41,
+          1.4
+        ],
+        [
+          -0.33,
+          1.31
+        ],
+        [
+          -1.42,
+          -1.08
+        ],
+        [
+          1.22,
+          -0.04
+        ],
+        [
+          -0.29,
+          1.9
+        ],
+        [
+          0.49,
+          2.01
+        ],
+        [
+          0.82,
+          -0.34
+        ],
+        [
+          -1.09,
+          -1.0
+        ],
+        [
+          1.45,
+          -0.64
+        ],
+        [
+          -0.85,
+          -0.75
+        ],
+        [
+          -0.23,
+          1.37
+        ],
+        [
+          -0.21,
+          1.52
+        ],
+        [
+          -1.53,
+          -0.76
+        ],
+        [
+          -0.57,
+          -1.21
+        ],
+        [
+          -0.61,
+          1.48
+        ],
+        [
+          -1.08,
+          -1.14
+        ],
+        [
+          -0.15,
+          1.67
+        ],
+        [
+          -0.72,
+          -0.39
+        ],
+        [
+          0.07,
+          0.94
+        ],
+        [
+          0.06,
+          1.13
+        ],
+        [
+          -1.27,
+          -1.48
+        ],
+        [
+          -1.02,
+          -1.2
+        ],
+        [
+          -0.69,
+          -0.88
+        ],
+        [
+          -0.82,
+          -0.17
+        ],
+        [
+          0.95,
+          -0.3
+        ],
+        [
+          0.23,
+          1.44
+        ],
+        [
+          1.47,
+          -0.9
+        ],
+        [
+          -0.78,
+          -1.46
+        ],
+        [
+          0.78,
+          1.44
+        ]
+      ],
+      "labels": {
+        "k-means": [
+          2,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          2,
+          2,
+          0,
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          0,
+          1,
+          2,
+          2,
+          0,
+          2,
+          1,
+          2,
+          1,
+          1,
+          1,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0,
+          1,
+          1,
+          2,
+          0,
+          2,
+          0,
+          1,
+          0,
+          2,
+          2,
+          0,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          2,
+          0,
+          2,
+          2,
+          2,
+          2,
+          0,
+          1,
+          2,
+          0,
+          1,
+          2,
+          1,
+          2,
+          0,
+          0,
+          2,
+          2,
+          1,
+          0,
+          2,
+          1,
+          1,
+          1,
+          2,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          2,
+          0,
+          2,
+          2,
+          1,
+          1,
+          2,
+          0,
+          2,
+          2,
+          2,
+          0,
+          0,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          0,
+          2,
+          1,
+          1,
+          2,
+          0,
+          2,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1,
+          2,
+          0,
+          1
+        ],
+        "GMM": [
+          2,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          2,
+          2,
+          0,
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          0,
+          1,
+          2,
+          2,
+          0,
+          2,
+          1,
+          2,
+          1,
+          1,
+          1,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0,
+          1,
+          1,
+          2,
+          0,
+          2,
+          0,
+          1,
+          0,
+          2,
+          2,
+          0,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          2,
+          0,
+          2,
+          2,
+          2,
+          2,
+          0,
+          1,
+          2,
+          0,
+          1,
+          2,
+          1,
+          2,
+          0,
+          0,
+          2,
+          2,
+          1,
+          0,
+          2,
+          1,
+          1,
+          1,
+          2,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          2,
+          0,
+          2,
+          2,
+          1,
+          1,
+          2,
+          0,
+          2,
+          2,
+          2,
+          0,
+          0,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          0,
+          2,
+          1,
+          1,
+          2,
+          0,
+          2,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1,
+          2,
+          0,
+          1
+        ],
+        "HDBSCAN": [
+          1,
+          0,
+          2,
+          0,
+          0,
+          2,
+          0,
+          2,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          -1,
+          0,
+          2,
+          1,
+          1,
+          0,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          0,
+          0,
+          1,
+          0,
+          2,
+          0,
+          2,
+          1,
+          1,
+          0,
+          1,
+          0,
+          2,
+          0,
+          1,
+          1,
+          0,
+          2,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0,
+          2,
+          1,
+          2,
+          1,
+          0,
+          0,
+          1,
+          1,
+          2,
+          0,
+          1,
+          -1,
+          2,
+          2,
+          1,
+          0,
+          0,
+          2,
+          2,
+          2,
+          1,
+          0,
+          2,
+          2,
+          0,
+          2,
+          2,
+          2,
+          0,
+          2,
+          0,
+          1,
+          0,
+          1,
+          1,
+          2,
+          2,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          0,
+          1,
+          2,
+          2,
+          1,
+          0,
+          1,
+          0,
+          2,
+          2,
+          0,
+          0,
+          2,
+          0,
+          2,
+          0,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          1,
+          0,
+          2
+        ]
+      },
+      "ari": {
+        "k-means": 1.0,
+        "GMM": 1.0,
+        "HDBSCAN": 0.9600002191468613
+      },
+      "noise": 2
+    },
+    "stretched": {
+      "points": [
+        [
+          2.36,
+          0.16
+        ],
+        [
+          0.7,
+          -0.41
+        ],
+        [
+          -0.13,
+          -0.83
+        ],
+        [
+          -1.55,
+          -1.67
+        ],
+        [
+          -0.81,
+          -0.52
+        ],
+        [
+          0.51,
+          -0.48
+        ],
+        [
+          0.07,
+          -0.8
+        ],
+        [
+          -0.66,
+          -1.18
+        ],
+        [
+          0.73,
+          -0.33
+        ],
+        [
+          1.16,
+          -0.07
+        ],
+        [
+          0.16,
+          -0.31
+        ],
+        [
+          0.81,
+          -0.33
+        ],
+        [
+          0.05,
+          -0.57
+        ],
+        [
+          2.06,
+          0.45
+        ],
+        [
+          -0.04,
+          -0.53
+        ],
+        [
+          -0.51,
+          -1.07
+        ],
+        [
+          1.02,
+          0.01
+        ],
+        [
+          0.29,
+          -0.4
+        ],
+        [
+          -2.4,
+          -1.92
+        ],
+        [
+          -0.46,
+          -1.31
+        ],
+        [
+          0.46,
+          -0.3
+        ],
+        [
+          -0.04,
+          -0.95
+        ],
+        [
+          0.3,
+          -0.54
+        ],
+        [
+          1.49,
+          0.32
+        ],
+        [
+          0.35,
+          -0.28
+        ],
+        [
+          0.16,
+          -0.8
+        ],
+        [
+          0.75,
+          -0.15
+        ],
+        [
+          0.14,
+          -0.78
+        ],
+        [
+          0.7,
+          -0.8
+        ],
+        [
+          0.86,
+          -0.11
+        ],
+        [
+          -1.23,
+          -1.42
+        ],
+        [
+          -0.68,
+          -0.95
+        ],
+        [
+          -1.51,
+          -1.78
+        ],
+        [
+          0.81,
+          0.0
+        ],
+        [
+          -1.66,
+          -1.78
+        ],
+        [
+          0.62,
+          -0.47
+        ],
+        [
+          1.82,
+          0.13
+        ],
+        [
+          0.68,
+          -0.52
+        ],
+        [
+          1.55,
+          0.2
+        ],
+        [
+          0.08,
+          -1.01
+        ],
+        [
+          1.74,
+          0.46
+        ],
+        [
+          0.86,
+          0.02
+        ],
+        [
+          0.64,
+          -0.46
+        ],
+        [
+          -0.39,
+          -1.1
+        ],
+        [
+          1.65,
+          -0.03
+        ],
+        [
+          -0.25,
+          -0.92
+        ],
+        [
+          0.42,
+          -0.34
+        ],
+        [
+          -0.72,
+          -1.48
+        ],
+        [
+          0.16,
+          -0.37
+        ],
+        [
+          0.94,
+          -0.11
+        ],
+        [
+          -0.05,
+          -0.68
+        ],
+        [
+          -0.03,
+          -0.56
+        ],
+        [
+          -0.47,
+          -0.96
+        ],
+        [
+          0.12,
+          -0.53
+        ],
+        [
+          0.25,
+          -0.05
+        ],
+        [
+          1.5,
+          0.48
+        ],
+        [
+          -1.56,
+          -1.7
+        ],
+        [
+          -0.33,
+          -0.8
+        ],
+        [
+          -1.91,
+          -1.6
+        ],
+        [
+          1.36,
+          -0.17
+        ],
+        [
+          -0.55,
+          -1.2
+        ],
+        [
+          0.25,
+          -0.43
+        ],
+        [
+          2.15,
+          0.52
+        ],
+        [
+          0.96,
+          -0.12
+        ],
+        [
+          1.81,
+          0.5
+        ],
+        [
+          1.61,
+          0.02
+        ],
+        [
+          0.16,
+          -0.78
+        ],
+        [
+          1.58,
+          0.36
+        ],
+        [
+          0.03,
+          -0.78
+        ],
+        [
+          0.77,
+          -0.4
+        ],
+        [
+          -0.62,
+          -0.98
+        ],
+        [
+          2.54,
+          0.73
+        ],
+        [
+          -0.14,
+          -1.02
+        ],
+        [
+          -1.0,
+          -1.19
+        ],
+        [
+          1.04,
+          -0.09
+        ],
+        [
+          -0.05,
+          0.68
+        ],
+        [
+          -0.08,
+          0.33
+        ],
+        [
+          -0.77,
+          0.26
+        ],
+        [
+          -1.01,
+          -0.01
+        ],
+        [
+          -1.06,
+          -0.0
+        ],
+        [
+          0.47,
+          0.88
+        ],
+        [
+          -0.55,
+          0.53
+        ],
+        [
+          0.1,
+          1.09
+        ],
+        [
+          -2.32,
+          -0.51
+        ],
+        [
+          -0.79,
+          0.25
+        ],
+        [
+          0.33,
+          1.1
+        ],
+        [
+          0.59,
+          1.07
+        ],
+        [
+          1.15,
+          1.31
+        ],
+        [
+          -0.54,
+          0.53
+        ],
+        [
+          -1.03,
+          0.51
+        ],
+        [
+          0.4,
+          1.36
+        ],
+        [
+          -0.33,
+          0.41
+        ],
+        [
+          -0.25,
+          0.69
+        ],
+        [
+          -0.91,
+          0.23
+        ],
+        [
+          -0.5,
+          0.72
+        ],
+        [
+          -1.04,
+          0.29
+        ],
+        [
+          -0.84,
+          -0.0
+        ],
+        [
+          -0.88,
+          -0.07
+        ],
+        [
+          -0.3,
+          0.72
+        ],
+        [
+          -0.25,
+          0.67
+        ],
+        [
+          1.12,
+          1.4
+        ],
+        [
+          -0.14,
+          0.55
+        ],
+        [
+          -1.88,
+          -0.26
+        ],
+        [
+          -2.0,
+          -0.36
+        ],
+        [
+          -0.45,
+          0.65
+        ],
+        [
+          -0.33,
+          0.33
+        ],
+        [
+          0.03,
+          0.59
+        ],
+        [
+          -0.51,
+          0.4
+        ],
+        [
+          -0.45,
+          0.39
+        ],
+        [
+          -1.08,
+          0.01
+        ],
+        [
+          -2.28,
+          -0.68
+        ],
+        [
+          -1.53,
+          0.01
+        ],
+        [
+          0.99,
+          0.88
+        ],
+        [
+          -0.2,
+          0.55
+        ],
+        [
+          -1.34,
+          0.0
+        ],
+        [
+          -0.61,
+          -0.03
+        ],
+        [
+          -0.57,
+          0.32
+        ],
+        [
+          -0.14,
+          0.36
+        ],
+        [
+          0.16,
+          0.93
+        ],
+        [
+          -1.33,
+          -0.23
+        ],
+        [
+          -0.36,
+          0.36
+        ],
+        [
+          1.23,
+          1.45
+        ],
+        [
+          -1.19,
+          -0.17
+        ],
+        [
+          -0.6,
+          0.8
+        ],
+        [
+          -0.52,
+          0.41
+        ],
+        [
+          0.13,
+          0.76
+        ],
+        [
+          1.79,
+          1.63
+        ],
+        [
+          0.32,
+          0.91
+        ],
+        [
+          0.33,
+          0.64
+        ],
+        [
+          1.28,
+          1.42
+        ],
+        [
+          -0.23,
+          0.36
+        ],
+        [
+          -1.06,
+          0.18
+        ],
+        [
+          0.49,
+          1.13
+        ],
+        [
+          0.7,
+          1.24
+        ],
+        [
+          -0.39,
+          0.63
+        ],
+        [
+          0.21,
+          0.79
+        ],
+        [
+          0.21,
+          1.07
+        ],
+        [
+          -0.1,
+          0.56
+        ],
+        [
+          0.15,
+          1.16
+        ],
+        [
+          -0.53,
+          0.36
+        ],
+        [
+          -0.57,
+          0.6
+        ],
+        [
+          -2.05,
+          -0.45
+        ],
+        [
+          0.82,
+          1.0
+        ],
+        [
+          0.97,
+          1.37
+        ],
+        [
+          -0.86,
+          0.22
+        ],
+        [
+          -1.69,
+          -0.42
+        ],
+        [
+          1.4,
+          1.33
+        ],
+        [
+          1.35,
+          1.46
+        ],
+        [
+          0.56,
+          1.03
+        ],
+        [
+          -2.34,
+          -0.8
+        ]
+      ],
+      "labels": {
+        "k-means": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "GMM": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "HDBSCAN": [
+          -1,
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          1,
+          -1
+        ]
+      },
+      "ari": {
+        "k-means": -0.006029964841220935,
+        "GMM": 1.0,
+        "HDBSCAN": 0.6160537942804462
+      },
+      "noise": 32
+    },
+    "curved": {
+      "points": [
+        [
+          -1.42,
+          0.98
+        ],
+        [
+          0.6,
+          -0.16
+        ],
+        [
+          -0.42,
+          0.91
+        ],
+        [
+          -0.1,
+          0.79
+        ],
+        [
+          0.48,
+          0.3
+        ],
+        [
+          0.95,
+          -1.0
+        ],
+        [
+          -0.49,
+          -0.4
+        ],
+        [
+          0.8,
+          -0.03
+        ],
+        [
+          0.28,
+          -1.03
+        ],
+        [
+          -1.92,
+          0.21
+        ],
+        [
+          -0.44,
+          -0.54
+        ],
+        [
+          -0.68,
+          0.84
+        ],
+        [
+          -0.46,
+          -0.49
+        ],
+        [
+          -1.57,
+          0.83
+        ],
+        [
+          2.06,
+          -0.08
+        ],
+        [
+          -0.84,
+          0.99
+        ],
+        [
+          -2.13,
+          -0.26
+        ],
+        [
+          1.92,
+          -0.52
+        ],
+        [
+          0.81,
+          -1.13
+        ],
+        [
+          -0.89,
+          0.96
+        ],
+        [
+          1.53,
+          -0.68
+        ],
+        [
+          0.66,
+          -1.17
+        ],
+        [
+          2.1,
+          -0.07
+        ],
+        [
+          -0.74,
+          0.38
+        ],
+        [
+          0.59,
+          -0.08
+        ],
+        [
+          0.61,
+          -1.05
+        ],
+        [
+          1.72,
+          -0.51
+        ],
+        [
+          -1.92,
+          0.0
+        ],
+        [
+          -1.84,
+          0.34
+        ],
+        [
+          -0.74,
+          -0.26
+        ],
+        [
+          0.52,
+          0.37
+        ],
+        [
+          0.01,
+          0.89
+        ],
+        [
+          1.92,
+          -0.17
+        ],
+        [
+          -1.85,
+          0.46
+        ],
+        [
+          0.53,
+          0.09
+        ],
+        [
+          -0.13,
+          0.92
+        ],
+        [
+          -0.67,
+          0.23
+        ],
+        [
+          -0.96,
+          0.86
+        ],
+        [
+          0.74,
+          -1.09
+        ],
+        [
+          -1.92,
+          0.14
+        ],
+        [
+          1.57,
+          -0.75
+        ],
+        [
+          -0.67,
+          -0.08
+        ],
+        [
+          0.26,
+          0.72
+        ],
+        [
+          0.25,
+          0.6
+        ],
+        [
+          1.45,
+          -0.66
+        ],
+        [
+          -1.42,
+          0.85
+        ],
+        [
+          0.19,
+          0.85
+        ],
+        [
+          -0.5,
+          -0.02
+        ],
+        [
+          2.06,
+          -0.12
+        ],
+        [
+          -0.53,
+          -0.32
+        ],
+        [
+          -1.16,
+          0.87
+        ],
+        [
+          -0.54,
+          1.1
+        ],
+        [
+          0.07,
+          -0.99
+        ],
+        [
+          -1.39,
+          0.91
+        ],
+        [
+          -2.11,
+          -0.2
+        ],
+        [
+          -0.49,
+          1.06
+        ],
+        [
+          1.9,
+          -0.44
+        ],
+        [
+          0.3,
+          0.74
+        ],
+        [
+          0.84,
+          -1.07
+        ],
+        [
+          -0.22,
+          -0.73
+        ],
+        [
+          0.72,
+          -0.2
+        ],
+        [
+          0.54,
+          0.36
+        ],
+        [
+          2.1,
+          -0.02
+        ],
+        [
+          -2.12,
+          -0.07
+        ],
+        [
+          0.6,
+          0.2
+        ],
+        [
+          0.5,
+          0.4
+        ],
+        [
+          -0.08,
+          -0.87
+        ],
+        [
+          1.92,
+          -0.25
+        ],
+        [
+          0.02,
+          -0.79
+        ],
+        [
+          0.62,
+          0.25
+        ],
+        [
+          1.43,
+          -0.99
+        ],
+        [
+          -0.21,
+          -0.7
+        ],
+        [
+          -0.14,
+          1.11
+        ],
+        [
+          -0.9,
+          1.12
+        ],
+        [
+          1.78,
+          -0.82
+        ],
+        [
+          1.03,
+          -1.09
+        ],
+        [
+          0.63,
+          -1.15
+        ],
+        [
+          0.03,
+          -0.72
+        ],
+        [
+          -1.91,
+          0.44
+        ],
+        [
+          -0.63,
+          -0.4
+        ],
+        [
+          -1.06,
+          0.98
+        ],
+        [
+          -0.61,
+          1.1
+        ],
+        [
+          0.93,
+          -1.01
+        ],
+        [
+          2.04,
+          0.21
+        ],
+        [
+          -1.59,
+          0.83
+        ],
+        [
+          -0.15,
+          -0.73
+        ],
+        [
+          -1.79,
+          0.53
+        ],
+        [
+          1.25,
+          -0.98
+        ],
+        [
+          -0.42,
+          0.88
+        ],
+        [
+          1.97,
+          -0.37
+        ],
+        [
+          0.63,
+          0.4
+        ],
+        [
+          -1.51,
+          0.52
+        ],
+        [
+          -0.7,
+          0.3
+        ],
+        [
+          1.7,
+          -0.5
+        ],
+        [
+          2.06,
+          0.23
+        ],
+        [
+          -0.4,
+          1.0
+        ],
+        [
+          -0.62,
+          0.01
+        ],
+        [
+          0.38,
+          0.6
+        ],
+        [
+          -0.33,
+          -0.59
+        ],
+        [
+          -2.23,
+          -0.5
+        ],
+        [
+          -0.43,
+          -0.22
+        ],
+        [
+          0.67,
+          -0.19
+        ],
+        [
+          1.26,
+          -0.85
+        ],
+        [
+          -1.4,
+          0.87
+        ],
+        [
+          0.53,
+          -1.01
+        ],
+        [
+          -2.08,
+          -0.18
+        ],
+        [
+          1.99,
+          0.23
+        ],
+        [
+          -1.64,
+          0.61
+        ],
+        [
+          1.19,
+          -0.82
+        ],
+        [
+          -1.93,
+          0.22
+        ],
+        [
+          0.25,
+          0.63
+        ],
+        [
+          0.23,
+          -1.03
+        ],
+        [
+          -1.91,
+          0.22
+        ],
+        [
+          2.22,
+          0.26
+        ],
+        [
+          -1.68,
+          0.78
+        ],
+        [
+          -0.17,
+          0.87
+        ],
+        [
+          -0.65,
+          0.06
+        ],
+        [
+          2.22,
+          0.21
+        ],
+        [
+          -1.29,
+          0.92
+        ],
+        [
+          -0.3,
+          -0.79
+        ],
+        [
+          0.13,
+          0.59
+        ],
+        [
+          -0.68,
+          1.02
+        ],
+        [
+          -1.49,
+          0.95
+        ],
+        [
+          -0.65,
+          0.02
+        ],
+        [
+          1.32,
+          -0.64
+        ],
+        [
+          -0.42,
+          0.93
+        ],
+        [
+          -1.18,
+          1.04
+        ],
+        [
+          1.14,
+          -0.87
+        ],
+        [
+          0.63,
+          0.14
+        ],
+        [
+          -1.95,
+          0.25
+        ],
+        [
+          1.97,
+          0.39
+        ],
+        [
+          -0.16,
+          -0.75
+        ],
+        [
+          0.69,
+          -0.96
+        ],
+        [
+          0.17,
+          -0.95
+        ],
+        [
+          -2.08,
+          -0.08
+        ],
+        [
+          -0.39,
+          -0.41
+        ],
+        [
+          1.62,
+          -0.75
+        ],
+        [
+          -1.72,
+          0.4
+        ],
+        [
+          0.65,
+          -0.18
+        ],
+        [
+          -1.97,
+          0.09
+        ],
+        [
+          -0.43,
+          0.17
+        ],
+        [
+          -0.02,
+          0.91
+        ],
+        [
+          -0.37,
+          -0.6
+        ],
+        [
+          1.07,
+          -0.84
+        ],
+        [
+          1.79,
+          -0.36
+        ],
+        [
+          0.49,
+          -1.02
+        ],
+        [
+          0.17,
+          0.74
+        ],
+        [
+          0.69,
+          -0.25
+        ],
+        [
+          1.62,
+          -0.69
+        ],
+        [
+          0.25,
+          -0.86
+        ]
+      ],
+      "labels": {
+        "k-means": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "GMM": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "HDBSCAN": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          -1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          -1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "ari": {
+        "k-means": 0.26547379952528755,
+        "GMM": 0.4959951951951952,
+        "HDBSCAN": 0.9083237797213469
+      },
+      "noise": 5
+    }
+  }
+}

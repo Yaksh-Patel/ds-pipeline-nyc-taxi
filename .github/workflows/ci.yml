@@ -1,0 +1,50 @@
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 6 * * 1"   # Mondays, 06:17 UTC: the audit finds new problems in old code
+
+permissions:
+  contents: read           # nothing in this file needs more
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true # a newer push makes the older run pointless
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: pip install --require-hashes -r requirements.txt
+      - run: pip install --no-deps -e .
+      - run: ruff check src service tests
+      - run: ruff format --check src service tests
+      - run: pytest -ra        # -ra lists every skipped test and why
+
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - run: pip install pip-audit==2.10.1
+      # CVE-2026-92786: a crafted LightGBM model file can write out of bounds during SHAP
+      # prediction. No fixed release yet. We only load model files we made, checked by hash.
+      # Look again by 2027-03-01.
+      - run: pip-audit --require-hashes --disable-pip -r service/requirements.txt --ignore-vuln CVE-2026-92786

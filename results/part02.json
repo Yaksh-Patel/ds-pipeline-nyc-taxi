@@ -1,0 +1,324 @@
+{
+  "split": "fit on Jan-Mar 2024, scored on Apr 2024",
+  "baselines": {
+    "overall mean": {
+      "mae": 8.914194426666667,
+      "rmse": 13.11864317933007
+    },
+    "overall median": {
+      "mae": 8.6762425,
+      "rmse": 13.792293316982011
+    },
+    "median by hour of day": {
+      "mae": 8.636277,
+      "rmse": 13.714935099291495
+    },
+    "median by pickup zone": {
+      "mae": 7.476209416666666,
+      "rmse": 11.438537487826697
+    },
+    "median by route": {
+      "mae": 4.9686575,
+      "rmse": 8.516643412231788
+    },
+    "median by route and hour": {
+      "mae": 4.799917416666667,
+      "rmse": 8.291594887084617
+    }
+  },
+  "quote_sweep": [
+    {
+      "quantile": 0.3,
+      "mae": 5.630397450000001,
+      "cost": 15.678261150000003,
+      "share_late": 0.72639,
+      "share_over_5_min_late": 0.31804
+    },
+    {
+      "quantile": 0.35,
+      "mae": 5.387771100000001,
+      "cost": 14.609006299999999,
+      "share_late": 0.68126,
+      "share_over_5_min_late": 0.29037
+    },
+    {
+      "quantile": 0.4,
+      "mae": 5.1988413,
+      "cost": 13.647274233333333,
+      "share_late": 0.63579,
+      "share_over_5_min_late": 0.26438
+    },
+    {
+      "quantile": 0.45,
+      "mae": 5.0591823499999995,
+      "cost": 12.782954916666666,
+      "share_late": 0.59192,
+      "share_over_5_min_late": 0.24085
+    },
+    {
+      "quantile": 0.5,
+      "mae": 4.969003,
+      "cost": 11.979404666666667,
+      "share_late": 0.54622,
+      "share_over_5_min_late": 0.21852
+    },
+    {
+      "quantile": 0.55,
+      "mae": 4.931674258333333,
+      "cost": 11.256874491666666,
+      "share_late": 0.49875,
+      "share_over_5_min_late": 0.19677
+    },
+    {
+      "quantile": 0.6,
+      "mae": 4.958926333333333,
+      "cost": 10.625073666666667,
+      "share_late": 0.45135,
+      "share_over_5_min_late": 0.17566
+    },
+    {
+      "quantile": 0.65,
+      "mae": 5.055620350000001,
+      "cost": 10.094848083333332,
+      "share_late": 0.4046,
+      "share_over_5_min_late": 0.15625
+    },
+    {
+      "quantile": 0.7,
+      "mae": 5.237545483333333,
+      "cost": 9.649727616666667,
+      "share_late": 0.35659,
+      "share_over_5_min_late": 0.13687
+    },
+    {
+      "quantile": 0.75,
+      "mae": 5.536526875,
+      "cost": 9.325939625,
+      "share_late": 0.30677,
+      "share_over_5_min_late": 0.11661
+    },
+    {
+      "quantile": 0.8,
+      "mae": 5.998009666666668,
+      "cost": 9.159738999999998,
+      "share_late": 0.2552,
+      "share_over_5_min_late": 0.09549
+    },
+    {
+      "quantile": 0.85,
+      "mae": 6.716027175000001,
+      "cost": 9.248981591666666,
+      "share_late": 0.20229,
+      "share_over_5_min_late": 0.07594
+    },
+    {
+      "quantile": 0.9,
+      "mae": 7.860327166666668,
+      "cost": 9.744834833333334,
+      "share_late": 0.1488,
+      "share_over_5_min_late": 0.0564
+    }
+  ],
+  "is_late_rate_valid": 0.10057,
+  "always_on_time_accuracy": 0.89943,
+  "coverage": {
+    "routes_in_train": 11158,
+    "routes_with_5_plus": 4181,
+    "valid_trips_on_routes_with_5_plus": 0.95282,
+    "valid_trips_on_unseen_routes": 0.01875
+  },
+  "columns": {
+    "known_at_pickup": 11,
+    "not_yet_known": 10,
+    "missing_share_train": {
+      "passenger_count": 0.06683333333333333
+    }
+  },
+  "same_route_same_hour": {
+    "trips": 814527.0,
+    "mean_minutes": 11.986401453440658,
+    "mae_around_route_median": 3.605045075239974,
+    "mae_around_same_hour_median": 2.7841033098554755
+  },
+  "learning_curve_valid_mae": {
+    "1000": 7.083782405254206,
+    "3000": 6.262475190248536,
+    "10000": 5.410721414333756,
+    "30000": 4.760527401362682,
+    "100000": 4.314936649749399,
+    "300000": 4.098291740621502
+  },
+  "repro_gaps": {
+    "same_seed_twice": {
+      "mean_min": 0.0,
+      "max_min": 0.0
+    },
+    "two_threads_vs_one": {
+      "mean_min": 0.0,
+      "max_min": 0.0
+    },
+    "same_rows_shuffled": {
+      "mean_min": 0.286671917200972,
+      "max_min": 8.337018769289905,
+      "median_min": 0.15240772135787317,
+      "share_over_1_min": 0.05411,
+      "count_over_5_min": 41,
+      "mae_before": 4.098292977764952,
+      "mae_after": 4.1045968016094285
+    },
+    "same_rows_four_shuffles": {
+      "max_min": [
+        8.337018769289905,
+        8.891362377678778,
+        7.878459302356312,
+        10.110922754132726
+      ],
+      "mae_after": [
+        4.1045968016094285,
+        4.105154105729664,
+        4.098630269463944,
+        4.105923978900777
+      ]
+    },
+    "same_rows_shuffled_bins_from_all_rows": {
+      "mean_min": 0.0,
+      "max_min": 0.0
+    },
+    "same_order_other_bin_sample_seed": {
+      "mean_min": 0.2855341655168902,
+      "max_min": 9.824775619172613,
+      "median_min": 0.15559299253875603,
+      "share_over_1_min": 0.05177,
+      "count_over_5_min": 50,
+      "mae_before": 4.098292977764952,
+      "mae_after": 4.106455972534574
+    },
+    "150k_rows_shuffled": {
+      "mean_min": 0.0,
+      "max_min": 0.0
+    },
+    "same_rows_shuffled_deterministic": {
+      "mean_min": 0.286671917200972,
+      "max_min": 8.337018769289905
+    }
+  },
+  "repro_mae_by_seed_50k_rows": {
+    "42": 4.282927380302541,
+    "1": 4.284194790576736,
+    "2": 4.268902120265828,
+    "3": 4.281280435322772
+  },
+  "manifest": {
+    "yellow_tripdata_2024-01.parquet": {
+      "bytes": 49961641,
+      "sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510"
+    },
+    "yellow_tripdata_2024-02.parquet": {
+      "bytes": 50349284,
+      "sha256": "c76c43c18c6c6664080dd920baab4928988d5786a6b65980792ca7cd796f9f20"
+    },
+    "yellow_tripdata_2024-03.parquet": {
+      "bytes": 60078280,
+      "sha256": "2d4cdc8fb96726cdd3803b13b02d2e61e71d45720aff0ebc693a8bdd1f249823"
+    },
+    "yellow_tripdata_2024-04.parquet": {
+      "bytes": 59133625,
+      "sha256": "ce37f736c7cf9e92164c850ef2b502a8f7bb590fc1804b6edbcb80293da01b89"
+    },
+    "yellow_tripdata_2024-05.parquet": {
+      "bytes": 62553128,
+      "sha256": "1974230be2b5a3ea92e47b5eb77f32dbf1de896d81ad8df4ab6faba52749ad23"
+    },
+    "yellow_tripdata_2024-06.parquet": {
+      "bytes": 59859922,
+      "sha256": "677cf14c8347f745b583f012fbdba072334c6c4efa17bfd6a64369f2ba30329c"
+    },
+    "yellow_tripdata_2025-01.parquet": {
+      "bytes": 59158238,
+      "sha256": "9af277e4c0d3f9deb30644da822981e1e7df6af58313170fd3aa8a474485488a"
+    }
+  },
+  "lock": {
+    "asked_for": 33,
+    "locked_packages": 136,
+    "for_this_platform": 131,
+    "other_platforms_only": [
+      "colorama",
+      "nvidia-nccl-cu13",
+      "pywin32",
+      "tzdata",
+      "waitress"
+    ],
+    "not_installed": [],
+    "versions_that_differ": {}
+  },
+  "quote_gap_at_0.75": {
+    "same_months_5_fold": {
+      "under 5 trips": {
+        "share_of_trips": 0.036063333333333336,
+        "share_over": 0.5622515944172289
+      },
+      "5 to 99": {
+        "share_of_trips": 0.30009,
+        "share_over": 0.27942728292623326
+      },
+      "100 or more": {
+        "share_of_trips": 0.6638466666666667,
+        "share_over": 0.25216666499292006
+      },
+      "all": {
+        "share_of_trips": 1.0,
+        "share_over": 0.27153
+      },
+      "best_quantile": 0.78
+    },
+    "april": {
+      "under 5 trips": {
+        "share_of_trips": 0.04718,
+        "share_over": 0.5540483255616787
+      },
+      "5 to 99": {
+        "share_of_trips": 0.31291,
+        "share_over": 0.3044325844492026
+      },
+      "100 or more": {
+        "share_of_trips": 0.63991,
+        "share_over": 0.2896813614414527
+      },
+      "all": {
+        "share_of_trips": 1.0,
+        "share_over": 0.30677
+      },
+      "best_quantile": 0.81
+    },
+    "median_minutes_by_month": {
+      "2024-01": 11.733333333333333,
+      "2024-02": 12.133333333333333,
+      "2024-03": 12.55,
+      "2024-04": 12.95
+    }
+  },
+  "fresh_resolve": {
+    "asked_for": 33,
+    "locked_packages": 132,
+    "for_this_platform": 132,
+    "other_platforms_only": [],
+    "not_installed": [
+      "tzdata"
+    ],
+    "versions_that_differ": {
+      "graphene": {
+        "locked": "3.4",
+        "installed": "3.4.3"
+      },
+      "python-dateutil": {
+        "locked": "4.0.0",
+        "installed": "2.9.0.post0"
+      },
+      "wrapt": {
+        "locked": "2.5.2",
+        "installed": "2.6.0.dev1"
+      }
+    }
+  }
+}

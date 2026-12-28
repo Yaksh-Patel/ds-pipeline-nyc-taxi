@@ -1,0 +1,20 @@
+{
+  "rows": {
+    "train": 300000,
+    "valid": 100000,
+    "test": 100000
+  },
+  "valid": {
+    "mae_overall_median": 8.6762425,
+    "mae_route_median": 4.9686575,
+    "mae_lightgbm_default": 4.098292977764952,
+    "mae_final_params": 3.8952144308087853
+  },
+  "test": {
+    "mae_overall_median": 9.412193166666666,
+    "mae_route_median": 5.592800416666666,
+    "mae_lightgbm_default": 4.631403654416767,
+    "mae_final_params": 4.395326073526299,
+    "mae_final_refit_train_plus_valid": 4.303386132872647
+  }
+}

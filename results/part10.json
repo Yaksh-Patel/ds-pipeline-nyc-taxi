@@ -1,0 +1,398 @@
+{
+  "bundle": {
+    "bytes": {
+      "boroughs.json": 4820,
+      "metadata.json": 1966,
+      "model.joblib": 8072960
+    },
+    "metadata": {
+      "name": "taxi-duration",
+      "version": "1.0.0",
+      "created": "2026-12-28T08:44:39+00:00",
+      "python": "3.13.15",
+      "packages": {
+        "scikit-learn": "1.10.0",
+        "lightgbm": "4.7.0",
+        "pandas": "3.1.2",
+        "numpy": "2.5.5",
+        "pyarrow": "26.0.1",
+        "joblib": "1.6.0"
+      },
+      "files": {
+        "model.joblib": "4953b250994783d666cfc9eb46280f24732e1e44d010d9c758c2286c3928a35a",
+        "boroughs.json": "86e96ef0c08178fed35f808c9e06abac33a794f7dd6b1bebde8219d7f1187ca0"
+      },
+      "output": "predicted trip duration in minutes, at pickup",
+      "trained_on": {
+        "months": [
+          "2024-01",
+          "2024-02",
+          "2024-03",
+          "2024-04"
+        ],
+        "rows": 400000,
+        "sha256": {
+          "2024-01": "2ad8517e710237ced194b5c32deeddd06a5d4987ee80b048ec5349b264730980",
+          "2024-02": "2876fdc103c70020f25bbe083bd40bb822a58aad07b632b7e8b89d1f51714a05",
+          "2024-03": "d4ea528edc41b3bc84582784b30e8318422567801f5b9b964b7040a1d1cab3b0",
+          "2024-04": "bc7219b61eb918c3ac2f4388bf602f85abd2844ba6834f48d6e502af43f5675d"
+        }
+      },
+      "metrics": {
+        "test_month": "2024-05",
+        "mae_min": 4.303386132872647
+      },
+      "golden": {
+        "inputs": [
+          {
+            "pickup_zone": 162,
+            "dropoff_zone": 170,
+            "pickup_at": "2024-05-21T17:37:32",
+            "vendor_id": 2,
+            "passenger_count": 2
+          },
+          {
+            "pickup_zone": 161,
+            "dropoff_zone": 237,
+            "pickup_at": "2024-05-18T11:05:00",
+            "vendor_id": 1,
+            "passenger_count": null
+          },
+          {
+            "pickup_zone": 132,
+            "dropoff_zone": 230,
+            "pickup_at": "2024-05-10T23:40:00",
+            "vendor_id": 2,
+            "passenger_count": 1
+          },
+          {
+            "pickup_zone": 132,
+            "dropoff_zone": 172,
+            "pickup_at": "2024-05-26T15:47:42",
+            "vendor_id": 2,
+            "passenger_count": 2
+          }
+        ],
+        "outputs": [
+          7.862443448789238,
+          6.88171072041521,
+          41.01356788650339,
+          55.536551819764306
+        ]
+      }
+    },
+    "silent_edit": "the model loads but no longer gives the answers it was saved with"
+  },
+  "pickle": {
+    "imports": [
+      "builtins.slice",
+      "collections.OrderedDict",
+      "collections.defaultdict",
+      "lightgbm.basic.Booster",
+      "lightgbm.sklearn.LGBMRegressor",
+      "numpy._core.multiarray._reconstruct",
+      "numpy._core.multiarray.scalar",
+      "numpy._core.numeric._frombuffer",
+      "numpy.dtype",
+      "numpy.float64",
+      "numpy.ndarray",
+      "pandas.DataFrame",
+      "pandas.Index",
+      "pandas.MultiIndex",
+      "pandas.StringDtype",
+      "pandas._libs.internals._unpickle_block",
+      "pandas.arrays.ArrowStringArray",
+      "pandas.core.indexes.base._new_Index",
+      "pandas.core.internals.managers.BlockManager",
+      "pyarrow.lib._restore_array",
+      "pyarrow.lib.py_buffer",
+      "pyarrow.lib.type_for_alias",
+      "sklearn.compose._column_transformer.ColumnTransformer",
+      "sklearn.pipeline.Pipeline",
+      "sklearn.preprocessing._encoders.OrdinalEncoder",
+      "sklearn.preprocessing._function_transformer.FunctionTransformer",
+      "taxi.features.ZonePairHistory"
+    ],
+    "imports_by_package": {
+      "builtins": 1,
+      "collections": 2,
+      "lightgbm": 2,
+      "numpy": 6,
+      "pandas": 8,
+      "pyarrow": 3,
+      "sklearn": 4,
+      "taxi": 1
+    },
+    "routes_stored": 4660,
+    "missing_module": {
+      "without_our_package": "ModuleNotFoundError: No module named 'taxi'",
+      "with_our_package": "loaded",
+      "function_from_a_notebook": [
+        "saved",
+        "AttributeError: Can't get attribute 'add_rush_hour' on <module '__main__' (<class '_frozen_importlib.BuiltinImporter'>)>"
+      ]
+    },
+    "edited_code": {
+      "rows": 100000,
+      "rows_on_rare_routes": 4250,
+      "rows_changed_over_1_min": 3735,
+      "biggest_change_min": 60.62616455877938,
+      "mae_all_before_after": [
+        4.303386132872647,
+        4.480943214616156
+      ],
+      "mae_rare_before_after": [
+        10.408086109729613,
+        14.585899797812177
+      ]
+    },
+    "runs_code": {
+      "bytes": 79,
+      "printed": "this line was printed by loading a file",
+      "allow_list_says": "builtins.print is not allowed"
+    },
+    "sizes": {
+      "joblib": 8072784,
+      "trees": 500,
+      "joblib_compress_3": 2936138,
+      "joblib_compress_9": 2720803,
+      "booster_text": 7960045
+    }
+  },
+  "skew": {
+    "mae_right": 4.303386132872647,
+    "mae_utc_clock": 5.488515401032623,
+    "share_moved_over_1_min_utc": 0.67023,
+    "na_borough_type": "float",
+    "trips_touching_zone_265": 406,
+    "na_borough_max_gap_min": 27.14930261801419,
+    "na_borough_mean_gap_on_those": 2.512077051352032
+  },
+  "clusters": {
+    "zones": 62,
+    "adjusted_rand": 0.9176806620260435,
+    "same_label": 0.0
+  },
+  "mlflow": {
+    "version": 1,
+    "files": [
+      "MLmodel",
+      "__init__.py",
+      "conda.yaml",
+      "data.py",
+      "download.py",
+      "features.py",
+      "input_example.json",
+      "model.pkl",
+      "model.py",
+      "python_env.yaml",
+      "requirements.txt",
+      "serving_input_example.json"
+    ],
+    "missing_column": "Model is missing inputs ['VendorID'].",
+    "max_gap_min": 0.0,
+    "mean_gap_min": 0.0,
+    "rows": 1000
+  },
+  "formats": {
+    "skops_whole_pipeline": "TypeError: no default __reduce__ due to non-trivial __cinit__",
+    "skops": {
+      "must_trust": [
+        "collections.OrderedDict",
+        "lightgbm.basic.Booster",
+        "lightgbm.sklearn.LGBMRegressor"
+      ],
+      "bytes": 8158144,
+      "max_gap_min": 0.0,
+      "mean_gap_min": 0.0,
+      "rows": 100000
+    },
+    "native": {
+      "bytes": 7960045,
+      "max_gap_min": 0.0,
+      "mean_gap_min": 0.0,
+      "rows": 100000
+    },
+    "onnx": {
+      "bytes": 7125711,
+      "max_gap_min": 8.787332437520945e-05,
+      "mean_gap_min": 4.3770152210492345e-06,
+      "rows": 100000
+    },
+    "latency": {
+      "one_row": {
+        "features_only": {
+          "p50_ms": 3.1893545001366874,
+          "p95_ms": 3.9647452003464423
+        },
+        "lightgbm_sklearn": {
+          "p50_ms": 0.21210400063864654,
+          "p95_ms": 0.3155389494622796
+        },
+        "lightgbm_booster": {
+          "p50_ms": 0.02895800025726203,
+          "p95_ms": 0.033964300109801115
+        },
+        "onnxruntime": {
+          "p50_ms": 0.009000000318337698,
+          "p95_ms": 0.009717300508782502
+        }
+      },
+      "thousand_rows": {
+        "features_only": {
+          "p50_ms": 3.195374999904743,
+          "p95_ms": 3.8462351001726343
+        },
+        "lightgbm_sklearn": {
+          "p50_ms": 30.14960400014388,
+          "p95_ms": 36.00040655005614
+        },
+        "onnxruntime": {
+          "p50_ms": 8.41031199979625,
+          "p95_ms": 9.367230950374505
+        }
+      }
+    }
+  },
+  "clean_env": {
+    "rehearsal": {
+      "packages": 26,
+      "venv_mb": 429.236655,
+      "full_project_venv_mb": 1324.348455,
+      "ready": {
+        "status": "ready",
+        "model": "taxi-duration",
+        "model_version": "1.0.0"
+      },
+      "answer": {
+        "duration_min": 7.86,
+        "route_seen": true,
+        "model_version": "1.0.0"
+      },
+      "memory_mb": 216.109375
+    },
+    "wheel": {
+      "name": "taxi-0.1.0-py3-none-any.whl",
+      "bytes": 6816,
+      "files": [
+        "taxi/__init__.py",
+        "taxi/data.py",
+        "taxi/download.py",
+        "taxi/features.py",
+        "taxi/model.py",
+        "taxi-0.1.0.dist-info/METADATA",
+        "taxi-0.1.0.dist-info/WHEEL",
+        "taxi-0.1.0.dist-info/top_level.txt",
+        "taxi-0.1.0.dist-info/RECORD"
+      ]
+    },
+    "older_sklearn": {
+      "1.9.0": {
+        "without_pyarrow": "ModuleNotFoundError: No module named 'pyarrow'",
+        "running": "1.9.0",
+        "warnings": [
+          "Trying to unpickle estimator OrdinalEncoder from version 1.10.0 when using version 1.9.0",
+          "Trying to unpickle estimator FunctionTransformer from version 1.10.0 when using version 1.9.0",
+          "Trying to unpickle estimator OrdinalEncoder from version 1.10.0 when using version 1.9.0",
+          "Trying to unpickle estimator ColumnTransformer from version 1.10.0 when using version 1.9.0",
+          "Trying to unpickle estimator Pipeline from version 1.10.0 when using version 1.9.0"
+        ],
+        "max_gap_min": 0.0
+      },
+      "1.7.2": {
+        "without_pyarrow": "ModuleNotFoundError: No module named 'pyarrow'",
+        "running": "1.7.2",
+        "warnings": [
+          "Trying to unpickle estimator OrdinalEncoder from version 1.10.0 when using version 1.7.2",
+          "Trying to unpickle estimator FunctionTransformer from version 1.10.0 when using version 1.7.2",
+          "Trying to unpickle estimator OrdinalEncoder from version 1.10.0 when using version 1.7.2",
+          "Trying to unpickle estimator ColumnTransformer from version 1.10.0 when using version 1.7.2",
+          "Trying to unpickle estimator Pipeline from version 1.10.0 when using version 1.7.2"
+        ],
+        "max_gap_min": 0.0
+      }
+    }
+  },
+  "service": {
+    "measured_at": "2026-12-28T14:19",
+    "steps_ms": {
+      "read and check JSON": 0.005000000328436727,
+      "build columns": 1.07756250008606,
+      "route history": 1.3484999994943792,
+      "encode": 1.295479000418709,
+      "LightGBM": 0.3364789999977802,
+      "write JSON": 0.00783299992690445
+    },
+    "workers_1": {
+      "seconds_to_start": 1.3300416669999322,
+      "users_1": {
+        "p50_ms": 6.581458500022563,
+        "p95_ms": 9.29162915035704,
+        "p99_ms": 14.533247680456032,
+        "requests_per_second": 142.68586546206188
+      },
+      "users_8": {
+        "p50_ms": 46.950145999744564,
+        "p95_ms": 66.52907914990465,
+        "p99_ms": 98.0716237496108,
+        "requests_per_second": 165.1801970789847
+      }
+    },
+    "batch_of_1000": {
+      "p50_ms": 44.547729499754496,
+      "p95_ms": 61.31341220011564,
+      "p99_ms": 70.40801604028273
+    },
+    "workers_2": {
+      "seconds_to_start": 2.1541917910008124,
+      "users_1": {
+        "p50_ms": 5.928291500367777,
+        "p95_ms": 7.368366950140626,
+        "p99_ms": 13.468050829851563,
+        "requests_per_second": 162.8993927033305
+      },
+      "users_8": {
+        "p50_ms": 26.828166500308726,
+        "p95_ms": 35.12986009982341,
+        "p99_ms": 48.92555625003296,
+        "requests_per_second": 293.647772276237
+      }
+    },
+    "health_wait_ms": {
+      "good": 1.7421669999748701,
+      "bad": 459.2604580002444
+    }
+  },
+  "requirements": {
+    "project": 136,
+    "service": 26,
+    "names": [
+      "annotated-doc",
+      "annotated-types",
+      "anyio",
+      "click",
+      "cloudpickle",
+      "fastapi",
+      "h11",
+      "idna",
+      "joblib",
+      "lightgbm",
+      "narwhals",
+      "numpy",
+      "opentelemetry-api",
+      "pandas",
+      "pyarrow",
+      "pydantic",
+      "pydantic-core",
+      "python-dateutil",
+      "scikit-learn",
+      "scipy",
+      "six",
+      "starlette",
+      "threadpoolctl",
+      "typing-extensions",
+      "typing-inspection",
+      "uvicorn"
+    ]
+  }
+}

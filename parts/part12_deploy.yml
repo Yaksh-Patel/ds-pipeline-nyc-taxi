@@ -1,0 +1,98 @@
+# Example only: kept outside .github/workflows so it does not run. See Part 12.
+name: deploy
+
+on:
+  workflow_dispatch:
+    inputs:
+      model_version:
+        description: "Model bundle to ship, e.g. 1.0.0"
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-production   # one deployment at a time, and never cancel one half-way
+
+env:
+  REGION: us-central1
+  SERVICE: taxi-duration
+  IMAGE: us-central1-docker.pkg.dev/${{ vars.GCP_PROJECT }}/ml/taxi-duration
+
+jobs:
+  canary:
+    runs-on: ubuntu-24.04
+    environment: canary
+    permissions:
+      contents: read
+      id-token: write        # lets this job ask GitHub for an OIDC token
+    outputs:
+      digest: ${{ steps.build.outputs.digest }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - id: auth
+        uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77 # v3.1.0
+        with:
+          workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
+          service_account: ${{ vars.GCP_DEPLOYER }}
+          token_format: access_token
+      - uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+
+      - name: Fetch the approved model bundle
+        env:
+          MODEL_VERSION: ${{ inputs.model_version }}
+          BUCKET: ${{ vars.MODEL_BUCKET }}
+        run: |
+          mkdir -p artifacts/part10/bundle
+          gcloud storage cp "gs://$BUCKET/taxi-duration/$MODEL_VERSION/*" artifacts/part10/bundle/
+
+      - uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
+        with:
+          registry: us-central1-docker.pkg.dev
+          username: oauth2accesstoken
+          password: ${{ steps.auth.outputs.access_token }}
+      - id: build
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
+        with:
+          context: .
+          push: true
+          tags: ${{ env.IMAGE }}:${{ github.sha }}
+
+      - id: caller             # a second token, for calling the private service
+        uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77 # v3.1.0
+        with:
+          workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
+          service_account: ${{ vars.GCP_DEPLOYER }}
+          create_credentials_file: false
+          token_format: id_token
+          id_token_audience: ${{ vars.SERVICE_URL }}
+
+      - name: Deploy with no traffic, then smoke-test that revision
+        env:
+          DIGEST: ${{ steps.build.outputs.digest }}
+          TOKEN: ${{ steps.caller.outputs.id_token }}
+        run: |
+          gcloud run deploy "$SERVICE" --image "$IMAGE@$DIGEST" --region "$REGION" \
+            --port 8080 --no-traffic --tag candidate
+          URL=$(gcloud run services describe "$SERVICE" --region "$REGION" --format json \
+            | jq -r '.status.traffic[] | select(.tag == "candidate") | .url')
+          curl --fail --retry 5 --retry-all-errors "$URL/ready" -H "Authorization: Bearer $TOKEN"
+          curl --fail "$URL/predict" -H "Authorization: Bearer $TOKEN" -H 'content-type: application/json' \
+            -d '{"pickup_zone": 162, "dropoff_zone": 170, "pickup_at": "2024-05-21T17:37:32", "vendor_id": 2}'
+          gcloud run services update-traffic "$SERVICE" --region "$REGION" --to-tags candidate=5
+
+  production:
+    needs: canary
+    runs-on: ubuntu-24.04
+    environment: production  # required reviewers are set here, in the repository settings
+    permissions:
+      id-token: write
+    steps:
+      - uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77 # v3.1.0
+        with:
+          workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
+          service_account: ${{ vars.GCP_DEPLOYER }}
+      - uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+      - run: gcloud run services update-traffic "$SERVICE" --region "$REGION" --to-tags candidate=100

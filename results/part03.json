@@ -1,0 +1,458 @@
+{
+  "formats_1m_rows": {
+    "json_lines": {
+      "mb": 424.376892,
+      "read_all_s": 9.222462041000654,
+      "read_two_cols_s": null,
+      "pickup_dtype_on_read": "str"
+    },
+    "csv": {
+      "mb": 101.377161,
+      "read_all_s": 0.34103266700003587,
+      "read_two_cols_s": 0.20135575000040262,
+      "pickup_dtype_on_read": "str"
+    },
+    "csv_gzip": {
+      "mb": 18.033694,
+      "read_all_s": 0.4667638330001864,
+      "read_two_cols_s": 0.4107680420001998,
+      "pickup_dtype_on_read": "str"
+    },
+    "orc_zstd": {
+      "mb": 18.221201,
+      "read_all_s": 0.16884095899968088,
+      "read_two_cols_s": 0.02545233300043037,
+      "pickup_dtype_on_read": "datetime64[ns]"
+    },
+    "parquet_snappy": {
+      "mb": 20.711581,
+      "read_all_s": 0.0506325830001515,
+      "read_two_cols_s": 0.009611582999241364,
+      "pickup_dtype_on_read": "datetime64[us]"
+    },
+    "parquet_zstd": {
+      "mb": 16.669072,
+      "read_all_s": 0.05141858400020283,
+      "read_two_cols_s": 0.013759291000496887,
+      "pickup_dtype_on_read": "datetime64[us]"
+    }
+  },
+  "partitioning_jan_2024": {
+    "one_file": {
+      "files": 1,
+      "mb": 45.122524,
+      "one_day_ms": 3.9637500003664172,
+      "whole_month_ms": 7.509915999435179
+    },
+    "by_day": {
+      "files": 31,
+      "mb": 46.10144,
+      "one_day_ms": 7.6868330006618635,
+      "whole_month_ms": 16.099290999591176
+    },
+    "by_day_and_zone": {
+      "files": 6949,
+      "mb": 82.328257,
+      "one_day_ms": 1379.3288329998177,
+      "whole_month_ms": 3537.6863749997938
+    }
+  },
+  "engines_jan_mar_2024": {
+    "rows": 9554778,
+    "pandas_all_columns": {
+      "groups": 5764,
+      "seconds_incl_import": 1.5615249580005184,
+      "peak_gb": 3.226894336
+    },
+    "pandas_three_columns": {
+      "groups": 5764,
+      "seconds_incl_import": 1.0019151249998686,
+      "peak_gb": 1.281507328
+    },
+    "duckdb": {
+      "groups": 5764,
+      "seconds_incl_import": 0.6438334169997688,
+      "peak_gb": 0.335855616
+    }
+  },
+  "cleaning": {
+    "2024-01": {
+      "1 pickup outside the month": 18,
+      "2 under a minute": 35121,
+      "3 over three hours": 1983,
+      "4 zero distance": 36215,
+      "5 100 miles or more": 54,
+      "6 fare or total not positive": 32279,
+      "kept": 2858954,
+      "raw": 2964624,
+      "removed_share": 0.035643643173636885,
+      "over_23_hours": 1316,
+      "max_miles": 312722.3,
+      "pickup_range": [
+        "2002-12-31 22:59:39",
+        "2024-02-01 00:01:15"
+      ]
+    },
+    "2024-02": {
+      "1 pickup outside the month": 15,
+      "2 under a minute": 33743,
+      "3 over three hours": 1948,
+      "4 zero distance": 44969,
+      "5 100 miles or more": 64,
+      "6 fare or total not positive": 35658,
+      "kept": 2891129,
+      "raw": 3007526,
+      "removed_share": 0.03870190980892596,
+      "over_23_hours": 1279,
+      "max_miles": 222478.29,
+      "pickup_range": [
+        "2008-12-31 22:52:49",
+        "2024-03-01 00:01:37"
+      ]
+    },
+    "2024-03": {
+      "1 pickup outside the month": 23,
+      "2 under a minute": 40659,
+      "3 over three hours": 2171,
+      "4 zero distance": 59534,
+      "5 100 miles or more": 112,
+      "6 fare or total not positive": 52633,
+      "kept": 3427496,
+      "raw": 3582628,
+      "removed_share": 0.04330117444512804,
+      "over_23_hours": 1455,
+      "max_miles": 176836.3,
+      "pickup_range": [
+        "2002-12-31 22:17:10",
+        "2024-04-01 00:34:55"
+      ]
+    },
+    "2024-04": {
+      "1 pickup outside the month": 9,
+      "2 under a minute": 40234,
+      "3 over three hours": 2260,
+      "4 zero distance": 18180,
+      "5 100 miles or more": 143,
+      "6 fare or total not positive": 51599,
+      "kept": 3401864,
+      "raw": 3514289,
+      "removed_share": 0.031990823748416775,
+      "over_23_hours": 1476,
+      "max_miles": 270766.8,
+      "pickup_range": [
+        "2002-12-31 22:10:04",
+        "2024-05-01 00:02:36"
+      ]
+    },
+    "2024-05": {
+      "1 pickup outside the month": 33,
+      "2 under a minute": 43472,
+      "3 over three hours": 2299,
+      "4 zero distance": 19901,
+      "5 100 miles or more": 140,
+      "6 fare or total not positive": 54628,
+      "kept": 3603360,
+      "raw": 3723833,
+      "removed_share": 0.03235188044146986,
+      "over_23_hours": 1500,
+      "max_miles": 249151.44,
+      "pickup_range": [
+        "2002-12-31 16:46:07",
+        "2024-06-01 23:54:14"
+      ]
+    },
+    "2024-06": {
+      "1 pickup outside the month": 51,
+      "2 under a minute": 42351,
+      "3 over three hours": 2222,
+      "4 zero distance": 23696,
+      "5 100 miles or more": 143,
+      "6 fare or total not positive": 55276,
+      "kept": 3415454,
+      "raw": 3539193,
+      "removed_share": 0.03496249003657048,
+      "over_23_hours": 1496,
+      "max_miles": 195916.81,
+      "pickup_range": [
+        "2008-12-31 00:00:00",
+        "2026-06-26 23:53:12"
+      ]
+    },
+    "2025-01": {
+      "1 pickup outside the month": 22,
+      "2 under a minute": 40111,
+      "3 over three hours": 1377,
+      "4 zero distance": 64352,
+      "5 100 miles or more": 155,
+      "6 fare or total not positive": 127546,
+      "kept": 3241663,
+      "raw": 3475226,
+      "removed_share": 0.06720800316295972,
+      "over_23_hours": 836,
+      "max_miles": 276423.57,
+      "pickup_range": [
+        "2024-12-31 20:47:55",
+        "2025-02-01 00:00:44"
+      ]
+    }
+  },
+  "refunds": {
+    "negative_total_jan": 35504,
+    "with_matching_original": 30672,
+    "repeat_trip_keys_raw": 31109,
+    "repeat_trip_keys_clean": 8
+  },
+  "negative_fare_positive_total": {
+    "2024-01": {
+      "rows": 2064,
+      "share_of_flex_fare": 0.014725817268589203,
+      "rejected_by_the_fare_rule": 2040,
+      "with_a_positive_fare_twin": 0,
+      "median_fare": -1.0,
+      "median_min": 11.733333333333333,
+      "median_miles": 1.89,
+      "median_total": 3.0
+    },
+    "2024-02": {
+      "rows": 4654,
+      "share_of_flex_fare": 0.025074080060341578,
+      "rejected_by_the_fare_rule": 4610,
+      "with_a_positive_fare_twin": 0,
+      "median_fare": -1.0,
+      "median_min": 12.191666666666666,
+      "median_miles": 1.9,
+      "median_total": 3.0
+    },
+    "2024-03": {
+      "rows": 14295,
+      "share_of_flex_fare": 0.03354137825852319,
+      "rejected_by_the_fare_rule": 14175,
+      "with_a_positive_fare_twin": 0,
+      "median_fare": -1.0,
+      "median_min": 12.55,
+      "median_miles": 1.96,
+      "median_total": 3.0
+    },
+    "2024-04": {
+      "rows": 13984,
+      "share_of_flex_fare": 0.03422619047619048,
+      "rejected_by_the_fare_rule": 13864,
+      "with_a_positive_fare_twin": 0,
+      "median_fare": -1.0,
+      "median_min": 13.0,
+      "median_miles": 2.06,
+      "median_total": 3.0
+    },
+    "2024-05": {
+      "rows": 11146,
+      "share_of_flex_fare": 0.027543702707912204,
+      "rejected_by_the_fare_rule": 11033,
+      "with_a_positive_fare_twin": 0,
+      "median_fare": -1.0,
+      "median_min": 12.433333333333334,
+      "median_miles": 1.87,
+      "median_total": 3.0
+    },
+    "2024-06": {
+      "rows": 13118,
+      "share_of_flex_fare": 0.03193429102124976,
+      "rejected_by_the_fare_rule": 12827,
+      "with_a_positive_fare_twin": 0,
+      "median_fare": -1.0,
+      "median_min": 12.516666666666667,
+      "median_miles": 1.88,
+      "median_total": 3.0
+    },
+    "2025-01": {
+      "rows": 81401,
+      "share_of_flex_fare": 0.150701010276794,
+      "rejected_by_the_fare_rule": 71270,
+      "with_a_positive_fare_twin": 0,
+      "median_fare": -4.75,
+      "median_min": 13.816666666666666,
+      "median_miles": 1.97,
+      "median_total": 3.48
+    }
+  },
+  "lost_by_vendor_2025_01": {
+    "1": {
+      "raw": 753671,
+      "kept": 736853,
+      "same_start_and_end": 0.0008491768954888804
+    },
+    "2": {
+      "raw": 2719860,
+      "kept": 2504593,
+      "same_start_and_end": 2.7942614693403337e-05
+    },
+    "6": {
+      "raw": 489,
+      "kept": 217,
+      "same_start_and_end": 0.010224948875255624
+    },
+    "7": {
+      "raw": 1206,
+      "kept": 0,
+      "same_start_and_end": 1.0
+    }
+  },
+  "joins": {
+    "silver": 2858954,
+    "join_on_id": 2858954,
+    "join_on_zone_name": 2859191,
+    "corona_trips": 235,
+    "duplicated_zone_names": {
+      "Governor's Island/Ellis Island/Liberty Island": 3,
+      "Corona": 2
+    },
+    "inner_join_rate_code": 2743935,
+    "null_rate_code": 115019,
+    "borough_nan_in_pandas_ids": [
+      265
+    ],
+    "trips_touching_those_ids": 10928
+  },
+  "reruns": {
+    "replace_run_1": 2858954,
+    "replace_run_2": 2858954,
+    "append_after_2_runs": 5717908,
+    "gold_rebuild_identical": true
+  },
+  "point_in_time": {
+    "march_trips": 3420689,
+    "mae_same_day_leaky": 3.8780256721305033,
+    "mae_as_of_honest": 4.691701643160631,
+    "sparse_trips": 263054,
+    "sparse_mae_leaky": 3.1833930739189618,
+    "sparse_mae_honest": 9.526736596627675,
+    "share_only_trip_that_day": 0.02668263615897265,
+    "march_total": 3427496
+  },
+  "drift": {
+    "2024-01": {
+      "new_columns": [],
+      "lost_columns": [],
+      "null_passenger_count": 0.04727817085741733,
+      "null_but_not_payment_0": 0,
+      "vendors": [
+        1,
+        2,
+        6
+      ]
+    },
+    "2024-02": {
+      "new_columns": [],
+      "lost_columns": [],
+      "null_passenger_count": 0.061715177192150625,
+      "null_but_not_payment_0": 0,
+      "vendors": [
+        1,
+        2
+      ]
+    },
+    "2024-03": {
+      "new_columns": [],
+      "lost_columns": [],
+      "null_passenger_count": 0.11896015997195356,
+      "null_but_not_payment_0": 0,
+      "vendors": [
+        1,
+        2,
+        6
+      ]
+    },
+    "2024-04": {
+      "new_columns": [],
+      "lost_columns": [],
+      "null_passenger_count": 0.11626135471499356,
+      "null_but_not_payment_0": 0,
+      "vendors": [
+        1,
+        2,
+        6
+      ]
+    },
+    "2024-05": {
+      "new_columns": [],
+      "lost_columns": [],
+      "null_passenger_count": 0.10866921260969543,
+      "null_but_not_payment_0": 0,
+      "vendors": [
+        1,
+        2,
+        6
+      ]
+    },
+    "2024-06": {
+      "new_columns": [],
+      "lost_columns": [],
+      "null_passenger_count": 0.11606628968807296,
+      "null_but_not_payment_0": 0,
+      "vendors": [
+        1,
+        2,
+        6
+      ]
+    },
+    "2025-01": {
+      "new_columns": [
+        "cbd_congestion_fee"
+      ],
+      "lost_columns": [],
+      "null_passenger_count": 0.1554284527107014,
+      "null_but_not_payment_0": 0,
+      "vendors": [
+        1,
+        2,
+        6,
+        7
+      ]
+    }
+  },
+  "gold_shape_train": [
+    300000,
+    25
+  ],
+  "later": [
+    "2024-06",
+    "2025-01"
+  ],
+  "contract": {
+    "2024-01": [],
+    "2024-03": [],
+    "2024-05": [],
+    "2025-01": [
+      {
+        "column": "VendorID",
+        "check": "isin([1, 2, 6])",
+        "rows": 1206,
+        "example": "7"
+      },
+      {
+        "column": "nan",
+        "check": "column_in_schema",
+        "rows": 1,
+        "example": "cbd_congestion_fee"
+      },
+      {
+        "column": "nan",
+        "check": "under 15% missing passenger_count",
+        "rows": 1,
+        "example": "False"
+      }
+    ]
+  },
+  "api": {
+    "rows": 3500,
+    "calls": 7,
+    "failed_calls": 2
+  },
+  "clock_change": {
+    "trips": 978,
+    "median_min": 75.58333333333333,
+    "week_before_trips": 836,
+    "week_before_median_min": 14.108333333333334,
+    "pickups_2_to_3am_that_night": 0,
+    "pickups_2_to_3am_week_before": 3675
+  }
+}

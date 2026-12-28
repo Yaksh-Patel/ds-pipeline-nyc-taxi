@@ -1,0 +1,10 @@
+# What the service imports, and nothing from training. Versions come from ../requirements.txt.
+scikit-learn
+lightgbm
+pandas
+numpy
+pyarrow
+joblib
+fastapi
+uvicorn
+pydantic

@@ -1,0 +1,845 @@
+{
+  "features": {
+    "clock_linear_valid": {
+      "no hour": {
+        "mae": 4.992339056732295,
+        "rmse": 8.28528987216324
+      },
+      "hour as a number": {
+        "mae": 4.991871146566914,
+        "rmse": 8.284834113186383
+      },
+      "one sin/cos pair": {
+        "mae": 4.779804137491504,
+        "rmse": 8.047950596460463
+      },
+      "periodic spline, 8 columns": {
+        "mae": 4.765794654593524,
+        "rmse": 8.028683341268453
+      },
+      "one-hot, 24 columns": {
+        "mae": 4.7622607571723155,
+        "rmse": 8.023435033130808
+      }
+    },
+    "over_usual_by_hour": {
+      "mean": [
+        -1.0748463198176192,
+        -1.0922789425706474,
+        -1.4987944045646973,
+        -2.135192753030922,
+        -3.1946583728278037,
+        -3.6576589061345155,
+        -1.512883117958913,
+        0.6143066249598974,
+        1.4339783303629523,
+        1.79235216702443,
+        1.9055960437272252,
+        2.3403634085213034,
+        2.4704478592889334,
+        2.501329155280979,
+        3.2010030437188712,
+        3.694092190016103,
+        3.3486246042026484,
+        2.9049696138798025,
+        1.7207771993119299,
+        0.44974319929799206,
+        -0.395301196640872,
+        -0.7002799976666861,
+        -0.6559749844457317,
+        -0.8740815730149453
+      ],
+      "line": [
+        1.2607798383001594,
+        1.2653342683530293,
+        1.2698886984058992,
+        1.2744431284587692,
+        1.278997558511639,
+        1.283551988564509,
+        1.288106418617379,
+        1.2926608486702489,
+        1.2972152787231188,
+        1.3017697087759887,
+        1.3063241388288587,
+        1.3108785688817286,
+        1.3154329989345985,
+        1.3199874289874687,
+        1.3245418590403386,
+        1.3290962890932085,
+        1.3336507191460785,
+        1.3382051491989484,
+        1.3427595792518183,
+        1.3473140093046883,
+        1.3518684393575582,
+        1.3564228694104281,
+        1.360977299463298,
+        1.365531729516168
+      ],
+      "sin_cos": [
+        -1.7205999619070198,
+        -1.9281315703832207,
+        -1.9622663065063728,
+        -1.8206779444200016,
+        -1.5130154970144618,
+        -1.0602456516442063,
+        -0.49322392503367174,
+        0.1494080891963429,
+        0.8238560812756788,
+        1.4841575351221352,
+        2.085313997855822,
+        2.586357649999465,
+        2.9531431946732614,
+        3.1606748031494627,
+        3.194809539272615,
+        3.0532211771862436,
+        2.745558729780704,
+        2.292788884410448,
+        1.7257671577999139,
+        1.0831351435699,
+        0.40868715149056234,
+        -0.251614302355893,
+        -0.8527707650895792,
+        -1.3538144172332225
+      ]
+    },
+    "clock_lightgbm_valid_mae": {
+      "hour as a number": 4.098292977764952,
+      "sin/cos instead": 4.094349840729259
+    },
+    "miles_shape_linear_valid_rmse": {
+      "straight line": 9.135876022082483,
+      "10 quantile bins": 9.203046083310115,
+      "degree-3 polynomial": 8.864350212402934,
+      "cubic spline, 6 knots": 8.738967485503446
+    },
+    "interaction_ridge_valid": {
+      "additive": {
+        "columns": 27,
+        "mae": 4.761569072122531,
+        "rmse": 8.00430658389803
+      },
+      "with interactions": {
+        "columns": 378,
+        "mae": 4.557504628043889,
+        "rmse": 7.740466561981961
+      }
+    },
+    "poly_columns": {
+      "10 inputs, degree 2": 65,
+      "10 inputs, degree 3": 285,
+      "50 inputs, degree 2": 1325,
+      "50 inputs, degree 3": 23425
+    },
+    "facts": {
+      "top_mile_bin_starts_at": 7.43,
+      "jfk_median_min": 39.03333333333333,
+      "jfk_share_to_manhattan": 0.5415771709113225
+    },
+    "pairs": {
+      "distinct_train": 11158,
+      "pairs_seen_once": 4574,
+      "train_rows_in_pairs_under_5": 0.036063333333333336,
+      "train_rows_in_pairs_seen_once": 0.015246666666666667,
+      "valid_rows_without_pair_history": 0.04718
+    },
+    "self_inclusion": {
+      "min_trips=1, in-sample": {
+        "feature_mae_train": 3.8597437222222224,
+        "feature_mae_valid": 4.797541333333333,
+        "model_mae_train": 3.3749362579599316,
+        "model_mae_valid": 4.141631270026967
+      },
+      "min_trips=1, out-of-fold": {
+        "feature_mae_train": 4.404459749999999,
+        "feature_mae_valid": 4.797541333333333,
+        "model_mae_train": 3.657719154027326,
+        "model_mae_valid": 4.005811133971934
+      },
+      "min_trips=5, in-sample": {
+        "feature_mae_train": 4.3919523611111115,
+        "feature_mae_valid": 4.9686575,
+        "model_mae_train": 3.645703273698959,
+        "model_mae_valid": 4.098292977764952
+      },
+      "min_trips=5, out-of-fold": {
+        "feature_mae_train": 4.583607583333333,
+        "feature_mae_valid": 4.9686575,
+        "model_mae_train": 3.7443009497834625,
+        "model_mae_valid": 4.086735504995928
+      }
+    },
+    "haversine_example_miles": 13.529499558017864,
+    "geo_vs_metered": {
+      "spearman_train": 0.9132733590927914,
+      "rows_without_shape": 0.009116666666666667
+    },
+    "pace_minutes_per_mile": {
+      "0.05": 2.4668996530053016,
+      "0.5": 4.405868923251273,
+      "0.95": 6.310227289646269
+    },
+    "ablation_lightgbm": {
+      "zones and boroughs": {
+        "features": 6,
+        "valid": 5.853993775139602,
+        "test": 6.479414776880711
+      },
+      "+ calendar": {
+        "features": 10,
+        "valid": 5.5620307794955375,
+        "test": 6.118974760169338
+      },
+      "+ route history (the shared set)": {
+        "features": 14,
+        "valid": 4.098292977764952,
+        "test": 4.631403654416767
+      },
+      "+ zone geometry": {
+        "features": 20,
+        "valid": 3.8944988466794386,
+        "test": 4.40321138537021
+      },
+      "+ pace in the last hour": {
+        "features": 21,
+        "valid": 3.80111910841773,
+        "test": 4.185017663422826
+      },
+      "leaky: pace in the next hour": {
+        "features": 21,
+        "valid": 3.763222615019848,
+        "test": 4.114622384768717
+      }
+    },
+    "shared_plus_pace_only": {
+      "valid": 4.0070775852708085,
+      "test": 4.411689519439945
+    },
+    "tfidf": {
+      "shape": [
+        265,
+        610
+      ],
+      "nonzero_share": 0.005982060006186205,
+      "nearest_to_East_Harlem": {
+        "East Harlem North": 0.7728121584388782,
+        "East Harlem South": 0.7626831606761901,
+        "Central Harlem": 0.33627752987795995,
+        "Central Harlem North": 0.2705345972468341
+      }
+    },
+    "hourly_demand_april_mae": {
+      "same hour last week, no model": 515.5152777777778,
+      "lag_168 only": 539.5616510188569,
+      "four lags": 379.2463672110454,
+      "four lags + shifted 3h mean": 379.2467782824619,
+      "four lags + unshifted 3h mean": 2.407910907701686e-12
+    },
+    "hourly_demand_april_mean": 4880.965277777777
+  },
+  "selection": {
+    "candidates": {
+      "real": 22,
+      "noise": 10
+    },
+    "methods_2000_rows_5_draws": {
+      "F-test, p < 0.05": {
+        "kept": 18.4,
+        "noise_kept": 1.2,
+        "real_below_best_noise": 6.0,
+        "valid_mae": 4.338870096838784,
+        "seconds": 0.0016161441802978516,
+        "noise_kept_each_draw": [
+          2,
+          0,
+          2,
+          0,
+          2
+        ],
+        "valid_mae_each_draw": [
+          4.375,
+          4.239,
+          4.368,
+          4.351,
+          4.361
+        ]
+      },
+      "mutual information > 0": {
+        "kept": 22.4,
+        "noise_kept": 4.8,
+        "real_below_best_noise": 7.8,
+        "valid_mae": 4.465483826713764,
+        "seconds": 0.43370704650878905,
+        "noise_kept_each_draw": [
+          7,
+          4,
+          5,
+          3,
+          5
+        ],
+        "valid_mae_each_draw": [
+          4.71,
+          4.254,
+          4.435,
+          4.285,
+          4.644
+        ]
+      },
+      "lasso, non-zero weight": {
+        "kept": 27.4,
+        "noise_kept": 7.8,
+        "real_below_best_noise": 9.6,
+        "valid_mae": 4.294029200401492,
+        "seconds": 0.031145191192626952,
+        "noise_kept_each_draw": [
+          7,
+          8,
+          4,
+          10,
+          10
+        ],
+        "valid_mae_each_draw": [
+          4.317,
+          4.282,
+          4.272,
+          4.295,
+          4.305
+        ]
+      },
+      "LightGBM split count > 0": {
+        "kept": 30.4,
+        "noise_kept": 10.0,
+        "real_below_best_noise": 20.4,
+        "valid_mae": 4.302664686008236,
+        "seconds": 0.42633976936340334,
+        "noise_kept_each_draw": [
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "valid_mae_each_draw": [
+          4.323,
+          4.273,
+          4.306,
+          4.307,
+          4.304
+        ]
+      },
+      "LightGBM gain > 0": {
+        "kept": 30.4,
+        "noise_kept": 10.0,
+        "real_below_best_noise": 19.0,
+        "valid_mae": 4.302664686008236,
+        "seconds": 0.426422643661499,
+        "noise_kept_each_draw": [
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "valid_mae_each_draw": [
+          4.323,
+          4.273,
+          4.306,
+          4.307,
+          4.304
+        ]
+      },
+      "mean |SHAP| > 0": {
+        "kept": 30.4,
+        "noise_kept": 10.0,
+        "real_below_best_noise": 15.2,
+        "valid_mae": 4.302664686008236,
+        "seconds": 0.2162325382232666,
+        "noise_kept_each_draw": [
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "valid_mae_each_draw": [
+          4.323,
+          4.273,
+          4.306,
+          4.307,
+          4.304
+        ]
+      },
+      "permutation, mean > 2 sd": {
+        "kept": 14.0,
+        "noise_kept": 0.4,
+        "real_below_best_noise": 10.0,
+        "valid_mae": 4.238274557068124,
+        "seconds": 7.297657537460327,
+        "noise_kept_each_draw": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "valid_mae_each_draw": [
+          4.265,
+          4.216,
+          4.228,
+          4.241,
+          4.242
+        ]
+      },
+      "RFECV on gain": {
+        "kept": 22.8,
+        "noise_kept": 8.6,
+        "real_below_best_noise": null,
+        "valid_mae": 4.3116682180800225,
+        "seconds": 11.795419645309448,
+        "noise_kept_each_draw": [
+          7,
+          7,
+          9,
+          10,
+          10
+        ],
+        "valid_mae_each_draw": [
+          4.344,
+          4.284,
+          4.324,
+          4.303,
+          4.304
+        ]
+      },
+      "Boruta": {
+        "kept": 13.2,
+        "noise_kept": 0.0,
+        "real_below_best_noise": 7.0,
+        "valid_mae": 4.376187553860267,
+        "seconds": 3.62214617729187,
+        "noise_kept_each_draw": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "valid_mae_each_draw": [
+          4.395,
+          4.367,
+          4.362,
+          4.376,
+          4.381
+        ]
+      },
+      "forward, stop at +0.01": {
+        "kept": 6.0,
+        "noise_kept": 0.0,
+        "real_below_best_noise": null,
+        "valid_mae": 4.275097814613759,
+        "seconds": 139.6552288532257,
+        "noise_kept_each_draw": [
+          0
+        ],
+        "valid_mae_each_draw": [
+          4.275
+        ]
+      },
+      "all 32 candidates": {
+        "kept": 32.0,
+        "noise_kept": 10.0,
+        "real_below_best_noise": null,
+        "valid_mae": 4.306537527254153,
+        "seconds": null,
+        "noise_kept_each_draw": [
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "valid_mae_each_draw": [
+          4.323,
+          4.294,
+          4.303,
+          4.308,
+          4.305
+        ]
+      },
+      "the 22 real ones": {
+        "kept": 22.0,
+        "noise_kept": 0.0,
+        "real_below_best_noise": null,
+        "valid_mae": 4.235173812429472,
+        "seconds": null,
+        "noise_kept_each_draw": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "valid_mae_each_draw": [
+          4.245,
+          4.225,
+          4.225,
+          4.247,
+          4.235
+        ]
+      }
+    },
+    "methods_30000_rows": {
+      "F-test, p < 0.05": {
+        "kept": 21,
+        "noise_kept": 0,
+        "real_below_best_noise": 1,
+        "valid_mae": 4.039390785077271,
+        "seconds": 0.00269317626953125,
+        "real_dropped": [
+          "hour"
+        ]
+      },
+      "mutual information > 0": {
+        "kept": 25,
+        "noise_kept": 5,
+        "real_below_best_noise": 6,
+        "valid_mae": 3.912566163538628,
+        "seconds": 1.599945068359375,
+        "real_dropped": [
+          "is_night",
+          "passenger_count"
+        ]
+      },
+      "lasso, non-zero weight": {
+        "kept": 28,
+        "noise_kept": 7,
+        "real_below_best_noise": 5,
+        "valid_mae": 3.9201045427638626,
+        "seconds": 0.05845999717712402,
+        "real_dropped": [
+          "pu_y"
+        ]
+      },
+      "LightGBM split count > 0": {
+        "kept": 31,
+        "noise_kept": 10,
+        "real_below_best_noise": 12,
+        "valid_mae": 3.9326459578930995,
+        "seconds": 0.4306449890136719,
+        "real_dropped": [
+          "is_weekend"
+        ]
+      },
+      "LightGBM gain > 0": {
+        "kept": 31,
+        "noise_kept": 10,
+        "real_below_best_noise": 8,
+        "valid_mae": 3.9326459578930995,
+        "seconds": 0.43071699142456055,
+        "real_dropped": [
+          "is_weekend"
+        ]
+      },
+      "mean |SHAP| > 0": {
+        "kept": 31,
+        "noise_kept": 10,
+        "real_below_best_noise": 4,
+        "valid_mae": 3.9326459578930995,
+        "seconds": 0.224714994430542,
+        "real_dropped": [
+          "is_weekend"
+        ]
+      },
+      "permutation, mean > 2 sd": {
+        "kept": 19,
+        "noise_kept": 0,
+        "real_below_best_noise": 2,
+        "valid_mae": 3.893277727602983,
+        "seconds": 3.9718220233917236,
+        "real_dropped": [
+          "is_weekend",
+          "PULocationID",
+          "month"
+        ]
+      },
+      "RFECV on gain": {
+        "kept": 14,
+        "noise_kept": 0,
+        "real_below_best_noise": null,
+        "valid_mae": 3.908438778099393,
+        "seconds": 16.7621328830719,
+        "real_dropped": [
+          "is_weekend",
+          "is_night",
+          "passenger_count",
+          "PULocationID",
+          "pu_borough",
+          "do_borough",
+          "VendorID",
+          "month"
+        ]
+      },
+      "Boruta": {
+        "kept": 18,
+        "noise_kept": 0,
+        "real_below_best_noise": 2,
+        "valid_mae": 3.9078878358392912,
+        "seconds": 39.250727891922,
+        "real_dropped": [
+          "is_weekend",
+          "passenger_count",
+          "VendorID",
+          "month"
+        ]
+      },
+      "all 32 candidates": {
+        "kept": 32,
+        "noise_kept": 10,
+        "real_below_best_noise": null,
+        "valid_mae": 3.9314117268891966,
+        "seconds": null,
+        "real_dropped": []
+      },
+      "the 22 real ones": {
+        "kept": 22,
+        "noise_kept": 0,
+        "real_below_best_noise": null,
+        "valid_mae": 3.896176366653013,
+        "seconds": null,
+        "real_dropped": []
+      }
+    },
+    "elbow": {
+      "order": [
+        "pair_median_min",
+        "geo_miles",
+        "pace_last_hour",
+        "hour",
+        "do_median_min",
+        "pu_x",
+        "do_x",
+        "dow",
+        "do_y",
+        "pu_y",
+        "pu_median_min",
+        "VendorID",
+        "pu_borough",
+        "geo_bearing",
+        "DOLocationID",
+        "pair_median_miles",
+        "PULocationID",
+        "is_night",
+        "passenger_count",
+        "do_borough",
+        "noise_normal_1",
+        "month",
+        "is_weekend",
+        "noise_uniform_2",
+        "noise_uniform_1",
+        "noise_shuffled_pair_median_min",
+        "noise_5_levels_2",
+        "noise_normal_2",
+        "noise_5_levels_1",
+        "noise_shuffled_hour",
+        "noise_normal_3",
+        "noise_shuffled_PULocationID"
+      ],
+      "rows": 60000,
+      "seeds": 3,
+      "valid": {
+        "1": 4.960640517787982,
+        "2": 4.698649646497528,
+        "3": 4.202377283178863,
+        "4": 4.024977689647048,
+        "5": 3.9808129989500105,
+        "6": 3.956681193522448,
+        "7": 3.944692381068617,
+        "8": 3.916154521834018,
+        "10": 3.887605913512022,
+        "12": 3.886559820688147,
+        "15": 3.87756787483703,
+        "18": 3.8708690056899346,
+        "22": 3.8713891724612637,
+        "27": 3.8792572176792475,
+        "32": 3.8879763823833557
+      },
+      "valid_sd": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.006486155523900059,
+        "4": 0.0009966429144562992,
+        "5": 0.002283449949857776,
+        "6": 0.0021894598256766117,
+        "7": 0.002059938941252867,
+        "8": 0.0032386625529507045,
+        "10": 0.004331258084695113,
+        "12": 0.0018234069000669356,
+        "15": 0.0034489344439778,
+        "18": 0.0041864859899548865,
+        "22": 0.0030746374408548074,
+        "27": 0.0011627335406987143,
+        "32": 0.0030759593478239225
+      },
+      "test": {
+        "1": 5.577184816487872,
+        "2": 5.2800344542139905,
+        "3": 4.598309211464964,
+        "4": 4.403287693929623,
+        "5": 4.358216197568531,
+        "6": 4.340099966533933,
+        "7": 4.328522852056647,
+        "8": 4.301756617564422,
+        "10": 4.279446174905968,
+        "12": 4.286459761514188,
+        "15": 4.2769320880724875,
+        "18": 4.269065051369998,
+        "22": 4.265740040396018,
+        "27": 4.273941501476156,
+        "32": 4.284339635398609
+      }
+    },
+    "overlap": {
+      "spearman": {
+        "pair_median_min": {
+          "pair_median_min": 1.0,
+          "pair_median_miles": 0.946,
+          "geo_miles": 0.905
+        },
+        "pair_median_miles": {
+          "pair_median_min": 0.946,
+          "pair_median_miles": 1.0,
+          "geo_miles": 0.957
+        },
+        "geo_miles": {
+          "pair_median_min": 0.905,
+          "pair_median_miles": 0.957,
+          "geo_miles": 1.0
+        }
+      },
+      "pair_median_min alone in the model": 6.318946921320118,
+      "with its two relatives": {
+        "pair_median_min": 4.112904148000956,
+        "pair_median_miles": 0.032664727778535775,
+        "geo_miles": 2.759994786773059
+      },
+      "all three shuffled together": 7.4666470659352315,
+      "valid_mae_one": 3.983281221573124,
+      "valid_mae_three": 3.8767840191752208
+    },
+    "stability": {
+      "alpha": 0.1735033914475455,
+      "frequency": {
+        "is_night": 1.0,
+        "pair_median_min": 1.0,
+        "pace_last_hour": 1.0,
+        "geo_miles": 0.98,
+        "do_median_min": 0.93,
+        "pu_y": 0.91,
+        "noise_shuffled_hour": 0.91,
+        "hour": 0.87,
+        "do_x": 0.84,
+        "passenger_count": 0.72,
+        "DOLocationID": 0.72,
+        "do_borough": 0.67,
+        "do_y": 0.64,
+        "VendorID": 0.63,
+        "month": 0.61,
+        "noise_shuffled_PULocationID": 0.45,
+        "pu_x": 0.42,
+        "noise_5_levels_2": 0.4,
+        "noise_normal_1": 0.39,
+        "noise_uniform_1": 0.38,
+        "pu_borough": 0.36,
+        "noise_shuffled_pair_median_min": 0.35,
+        "noise_uniform_2": 0.32,
+        "noise_5_levels_1": 0.3,
+        "dow": 0.27,
+        "noise_normal_2": 0.27,
+        "pu_median_min": 0.26,
+        "noise_normal_3": 0.22,
+        "is_weekend": 0.22,
+        "geo_bearing": 0.2,
+        "PULocationID": 0.19,
+        "pair_median_miles": 0.14
+      },
+      "kept_at_0.8": [
+        "is_night",
+        "pair_median_min",
+        "pace_last_hour",
+        "geo_miles",
+        "do_median_min",
+        "pu_y",
+        "noise_shuffled_hour",
+        "hour",
+        "do_x"
+      ],
+      "max_noise": 0.91
+    },
+    "selection_outside_cv_auc": 0.891775,
+    "selection_inside_cv_auc": 0.51135,
+    "late_rate": {
+      "train": 0.07431333333333333,
+      "valid": 0.10057
+    },
+    "iv_10_bins_all_rows": {
+      "pace_last_hour": 0.29025205679882404,
+      "hour": 0.20650329238272136,
+      "pair_median_min": 0.518533536602323,
+      "geo_miles": 0.8550378770644602,
+      "dow": 0.07781762259073072,
+      "passenger_count": 0.0011333752152426217,
+      "noise_normal_1": 0.00044407725724065713
+    },
+    "iv_woe_hour": {
+      "0.0": 0.6037233280304121,
+      "1.0": 0.6995925776708257,
+      "2.0": 0.7812661687930241,
+      "3.0": 0.9258163644402188,
+      "4.0": 0.5128922551073062,
+      "5.0": 0.4432895510949779,
+      "6.0": 0.035731150613921014,
+      "7.0": -0.09959635914950472,
+      "8.0": -0.017612052452212756,
+      "9.0": -0.1530188073273443,
+      "10.0": -0.2440629684165664,
+      "11.0": -0.29174746416950365,
+      "12.0": -0.2446816109514011,
+      "13.0": -0.22278642256179162,
+      "14.0": -0.42346385448029733,
+      "15.0": -0.5383653986059403,
+      "16.0": -0.5108019645543495,
+      "17.0": -0.3211006300590041,
+      "18.0": 0.22443728332072715,
+      "19.0": 0.6528945161094277,
+      "20.0": 0.8160423790496993,
+      "21.0": 0.8917225431878362,
+      "22.0": 0.7563463576430968,
+      "23.0": 0.6598311219573889
+    },
+    "iv_shuffled_zone": {
+      "2000": {
+        "levels": 92,
+        "late_rows": 136,
+        "iv": 0.3827903813572229
+      },
+      "5000": {
+        "levels": 117,
+        "late_rows": 386,
+        "iv": 0.2197991296526195
+      },
+      "20000": {
+        "levels": 175,
+        "late_rows": 1476,
+        "iv": 0.0907418485074102
+      },
+      "300000": {
+        "levels": 236,
+        "late_rows": 22294,
+        "iv": 0.00977171717128679
+      }
+    },
+    "iv_shuffled_zone_auc": {
+      "same_5000_rows": 0.5976087083465281,
+      "validation": 0.5043551966149662
+    }
+  }
+}
